@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-mobile-web-app-title" content="radionook">
+  <meta name="theme-color" content="#F2EFE6">
+  <meta name="description" content="A cozy little corner of the internet.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>radionook</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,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">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <style>
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      color: #292E27;
+      background: #E1E5D9;
+      font: 16px/1.35 -apple-system, Helvetica, Arial, sans-serif;
+    }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    button {
+      font: inherit; color: inherit; background: none;
+      border: 0; padding: 0; cursor: pointer;
+      -webkit-appearance: none; appearance: none;
+    }
+    a { color: inherit; }
+    button:focus, a:focus { outline: 2px solid #687C5C; outline-offset: 3px; }
+    [hidden] { display: none !important; }
+    .visually-hidden {
+      position: absolute; width: 1px; height: 1px; padding: 0;
+      margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0;
+    }
+    .stage {
+      min-height: 100vh;
+      display: -webkit-flex; display: flex;
+      -webkit-align-items: center; align-items: center;
+      -webkit-justify-content: center; justify-content: center;
+      padding: 24px 12px;
+    }
+    .radio-unit { width: 364px; max-width: 100%; margin: 0 auto; }
+    .radio {
+      width: 364px; max-width: 100%; min-height: 516px;
+      padding: 38px 22px 15px;
+      background: #F2EFE6;
+      box-shadow: 0 2px 6px rgba(41,46,39,.12), 0 5px 13px rgba(41,46,39,.07);
+    }
+    .cup { width: 58px; margin: 0 auto; color: #4D6144; }
+    .cup svg { width: 100%; height: auto; display: block; }
+    .turntable {
+      position: relative; width: 280px; max-width: 100%;
+      margin: 27px auto 0;
+    }
+    .turntable::before { content: ""; display: block; padding-top: 100%; }
+    .record-disc {
+      position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+      -webkit-animation: turn 90s linear infinite;
+      animation: turn 90s linear infinite;
+      -webkit-animation-play-state: paused; animation-play-state: paused;
+      -webkit-transform-origin: 50% 50%; transform-origin: 50% 50%;
+      pointer-events: none;
+    }
+    .record-disc svg { display: block; height: 100%; width: 100%; }
+    .record-disc.is-spinning {
+      -webkit-animation-play-state: running; animation-play-state: running;
+    }
+    @-webkit-keyframes turn {
+      from { -webkit-transform: rotate(0deg); }
+      to { -webkit-transform: rotate(360deg); }
+    }
+    @keyframes turn {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .record-disc, .record-disc.is-spinning {
+        -webkit-animation: none; animation: none;
+      }
+    }
+    .main-control {
+      position: absolute; z-index: 1; width: 96px; height: 96px;
+      top: 50%; left: 50%; margin: -48px 0 0 -48px;
+      border-radius: 50%;
+    }
+    .main-control span { display: block; width: 100%; height: 100%; }
+    .main-control svg { display: block; height: 100%; width: 100%; }
+    .main-control .pause-symbol, .main-control.is-playing .play-symbol { display: none; }
+    .main-control.is-playing .pause-symbol { display: block; }
+    .main-control:active { opacity: .83; }
+    .main-control:disabled { opacity: .58; cursor: default; }
+    .transport {
+      display: table; table-layout: fixed; width: 100%;
+      min-height: 54px; margin: 20px 0 0;
+    }
+    .transport-cell { display: table-cell; vertical-align: middle; text-align: center; height: 54px; }
+    .transport-side { width: 48px; }
+    .skip {
+      display: inline-block; width: 48px; height: 48px; position: relative;
+      color: #4D6144;
+    }
+    .skip svg { position: absolute; left: 17px; top: 13px; width: 14px; height: 22px; }
+    .station-info { position: relative; padding: 0 2px; }
+    .station-name {
+      font: normal 22px/1.14 Georgia, "Times New Roman", serif;
+      text-decoration: none; display: inline-block;
+    }
+    .station-name.is-secondary {
+      font: 12px/1.15 -apple-system, Helvetica, Arial, sans-serif;
+      text-decoration: underline; color: #4D6144;
+      display: block; margin-top: 4px;
+    }
+    .status { display: block; font: normal 17px/1.15 Georgia, "Times New Roman", serif; }
+    .genres { display: table; table-layout: fixed; width: 100%; margin-top: 5px; }
+    .genre-cell { display: table-cell; text-align: center; }
+    .genre {
+      display: block; width: 100%; min-height: 48px;
+      font-size: 15px; line-height: 20px; color: #292E27;
+      text-align: center; padding: 10px 0 12px;
+    }
+    .genre span { position: relative; display: inline-block; }
+    .genre.is-selected { font-weight: bold; }
+    .genre.is-selected span:after {
+      content: ""; height: 3px; background: #4D6144; border-radius: 2px;
+      position: absolute; left: 0; right: 0; bottom: -7px;
+    }
+    .genre.is-pending { color: #62685D; }
+    .genre.is-pending.is-selected span:after { background: #687C5C; }
+    .native-toggle {
+      color: #62685D; display: block; margin: 2px auto 0;
+      font-size: 11px; min-height: 44px; padding: 6px 12px;
+      text-decoration: underline;
+    }
+    .audio-wrap { margin: 5px 15px 10px; }
+    audio { display: block; width: 100%; }
+    .no-script { font-size: 13px; text-align: center; }
+    @media (max-width: 480px) {
+      body { background: #F2EFE6; }
+      .stage {
+        display: block; min-height: 0; padding: 0;
+      }
+      .radio-unit { width: 100%; max-width: 364px; }
+      .radio {
+        width: 100%; max-width: 364px; min-height: 0;
+        margin: 0 auto; padding: 42px 20px 0;
+        box-shadow: none;
+      }
+      .cup { width: 67px; }
+      .turntable { margin-top: 31px; }
+      .transport { margin-top: 27px; }
+      .genres { margin-top: 9px; }
+    }
+    @media (max-width: 480px) and (max-height: 510px) {
+      .radio { padding-top: 22px; padding-bottom: 0; }
+      .cup { width: 57px; }
+      .turntable { width: 234px; margin-top: 19px; }
+      .main-control { width: 86px; height: 86px; margin: -43px 0 0 -43px; }
+      .transport { margin-top: 17px; }
+      .genres { margin-top: 5px; }
+    }
+    @media (max-width: 300px) {
+      .radio { padding-left: 12px; padding-right: 12px; }
+      .station-name { font-size: 20px; }
+      .transport-side, .skip { width: 44px; }
+      .skip svg { left: 15px; }
+    }
+    @media (min-width: 481px) and (max-height: 575px) {
+      .stage { padding: 12px; }
+      .radio { padding-top: 22px; min-height: 0; }
+      .turntable { width: 234px; margin-top: 19px; }
+      .main-control { width: 86px; height: 86px; margin: -43px 0 0 -43px; }
+      .transport { margin-top: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="stage">
+  <div class="radio-unit">
+    <main class="radio">
+      <h1 class="visually-hidden">radionook</h1>
+      <div class="cup" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="160" height="74" viewBox="0 0 160 74"><title>radionook</title><g transform="translate(80 37) rotate(0) scale(1.0)"><path d="M -22 3.15 A 77 15.5 0 1 0 22 3.15" stroke="#4D6144" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.8"/><path d="M -22 7.82 A 58 11.0 0 1 0 22 7.82" stroke="#4D6144" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.9"/><path d="M -22 12.55 A 39 6.6 0 1 0 22 12.55" stroke="#4D6144" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"/><path d="M 33 -21 C 63 -39 70 3 30 4" stroke="#4D6144" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/><path d="M-47 -31 Q-47 -34 -44 -34 H34 Q37 -34 37 -31 C36 -9 26 9 10 15 Q9 18 6 18 H-16 Q-19 18 -20 15 C-36 9 -46 -10 -47 -31Z" fill="#4D6144"/></g></svg></div>
+      <div class="turntable">
+        <div class="record-disc" id="record-disc" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280"><title>radionook</title><g transform="translate(140 140) rotate(0) scale(1.0)"><circle cx="0" cy="0" r="140" fill="#4D6144"/><circle r="139.3" fill="none" stroke="#292E27" stroke-width="1.3" opacity="0.45"/><circle r="136.7" fill="none" stroke="#E1E5D9" stroke-width="0.85" opacity="0.25"/><circle r="133.0" fill="none" stroke="#E1E5D9" stroke-width="1" opacity="0.105"/><circle r="130.3" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="127.6" fill="none" stroke="#E1E5D9" stroke-width="0.7" opacity="0.105"/><circle r="124.9" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="122.2" fill="none" stroke="#E1E5D9" stroke-width="1" opacity="0.105"/><circle r="92.5" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="89.8" fill="none" stroke="#E1E5D9" stroke-width="1" opacity="0.105"/><circle r="87.1" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="84.4" fill="none" stroke="#E1E5D9" stroke-width="0.7" opacity="0.105"/><circle r="81.7" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="79.0" fill="none" stroke="#E1E5D9" stroke-width="1" opacity="0.105"/><circle r="76.3" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="73.6" fill="none" stroke="#E1E5D9" stroke-width="0.7" opacity="0.105"/><circle r="70.9" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="68.2" fill="none" stroke="#E1E5D9" stroke-width="1" opacity="0.105"/><circle r="65.5" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="62.8" fill="none" stroke="#E1E5D9" stroke-width="0.7" opacity="0.105"/><circle r="60.1" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="57.4" fill="none" stroke="#E1E5D9" stroke-width="1" opacity="0.105"/><circle r="54.7" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="52.0" fill="none" stroke="#E1E5D9" stroke-width="0.7" opacity="0.105"/><circle r="124" fill="none" stroke="#292E27" stroke-width="0.85" opacity="0.33"/><circle r="90" fill="none" stroke="#292E27" stroke-width="0.8" opacity="0.25"/><circle r="55" fill="none" stroke="#F2EFE6" stroke-width="1" opacity="0.23"/><circle r="52" fill="none" stroke="#292E27" stroke-width="1" opacity="0.35"/><g transform="translate(0 0) rotate(-46.4051) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M484 538Q484 687 524.5 785.5Q565 884 632.0 932.5Q699 981 776 981Q877 981 931.0 922.5Q985 864 985 749Q985 639 940.0 586.0Q895 533 824 533Q752 533 715.0 571.0Q678 609 678 676V715Q677 744 665.0 758.5Q653 773 626 773Q598 773 574.5 749.5Q551 726 536.0 677.0Q521 628 521 548ZM499 903 521 683V183Q521 152 531.5 138.0Q542 124 575 118L656 104Q683 99 695.5 86.5Q708 74 708 51Q708 27 691.0 13.5Q674 0 642 0H132Q99 0 83.5 13.5Q68 27 68 50Q68 67 77.5 80.0Q87 93 108 101L138 111Q155 117 162.0 132.5Q169 148 169 183V705Q169 733 161.0 745.5Q153 758 136 762L99 767Q79 773 70.5 783.5Q62 794 62 811Q62 831 73.5 843.5Q85 856 116 867L316 942Q376 965 402.5 971.5Q429 978 444 978Q468 978 481.0 961.0Q494 944 499 903Z" transform="translate(-8.2476 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(-35.6254) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M674 132V153L649 156V778Q649 832 621.0 863.0Q593 894 543 894Q500 894 474.5 875.0Q449 856 449 827V728Q449 656 400.0 617.0Q351 578 262 578Q186 578 147.5 611.5Q109 645 109 706Q109 770 165.0 833.0Q221 896 331.5 938.0Q442 980 607 980Q804 980 900.5 904.0Q997 828 997 697V198Q997 174 1007.5 161.0Q1018 148 1038 148Q1058 148 1068.5 158.0Q1079 168 1088 178Q1094 184 1100.5 189.0Q1107 194 1116 194Q1131 194 1137.5 183.5Q1144 173 1144 156Q1144 117 1116.5 75.0Q1089 33 1034.0 3.5Q979 -26 897 -26Q797 -26 735.5 17.5Q674 61 674 132ZM70 211Q70 342 187.5 420.0Q305 498 517 498Q579 498 627.0 488.5Q675 479 708 462L680 387Q653 401 626.0 408.0Q599 415 567 415Q501 415 463.5 377.5Q426 340 426 271Q426 201 460.0 164.5Q494 128 548 128Q589 128 627.0 147.0Q665 166 688 197L711 129Q659 55 567.5 14.5Q476 -26 372 -26Q237 -26 153.5 40.5Q70 107 70 211Z" transform="translate(-9.4549 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(-23.536) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M784 171 773 174V1228Q773 1256 765.0 1268.0Q757 1280 740 1284L702 1290Q683 1295 674.0 1306.0Q665 1317 665 1334Q665 1354 676.5 1366.0Q688 1378 719 1389L925 1467Q969 1483 996.0 1490.5Q1023 1498 1048 1498Q1085 1498 1105.0 1477.0Q1125 1456 1125 1422V183Q1125 148 1132.0 132.5Q1139 117 1156 111L1186 101Q1207 93 1216.5 80.0Q1226 67 1226 50Q1226 27 1210.5 13.5Q1195 0 1161 0H928Q869 0 826.5 40.5Q784 81 784 141ZM60 448Q60 609 125.0 729.0Q190 849 302.0 915.0Q414 981 555 981Q675 981 765.5 927.5Q856 874 918 769L831 704Q783 778 732.0 812.0Q681 846 622 846Q564 846 519.5 808.5Q475 771 449.5 691.5Q424 612 424 485Q424 367 449.5 292.5Q475 218 519.0 182.5Q563 147 619 147Q683 147 737.0 187.5Q791 228 838 315L895 253Q814 123 709.0 48.5Q604 -26 473 -26Q354 -26 260.5 34.5Q167 95 113.5 202.0Q60 309 60 448Z" transform="translate(-10.4420 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(-13.8422) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M521 903V183Q521 148 528.5 132.5Q536 117 553 111L583 101Q604 93 613.0 80.0Q622 67 622 50Q622 27 606.5 13.5Q591 0 558 0H132Q99 0 83.5 13.5Q68 27 68 50Q68 67 77.5 79.5Q87 92 107 101L138 111Q155 117 162.5 132.5Q170 148 170 183V708Q170 736 161.5 748.5Q153 761 136 765L99 770Q79 776 70.5 786.5Q62 797 62 814Q62 834 73.5 846.0Q85 858 116 870L322 947Q368 964 394.5 971.5Q421 979 441 979Q481 979 501.0 957.5Q521 936 521 903ZM324 1099Q228 1099 171.5 1145.5Q115 1192 115 1271Q115 1349 171.5 1394.5Q228 1440 324 1440Q420 1440 476.5 1394.5Q533 1349 533 1271Q533 1192 476.5 1145.5Q420 1099 324 1099Z" transform="translate(-5.4413 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(-4.455) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M614 981Q776 981 898.0 917.0Q1020 853 1087.5 739.0Q1155 625 1155 474Q1155 333 1084.5 219.5Q1014 106 889.5 40.0Q765 -26 601 -26Q440 -26 318.0 38.5Q196 103 128.0 217.0Q60 331 60 480Q60 624 130.5 737.0Q201 850 325.5 915.5Q450 981 614 981ZM686 97Q739 107 770.0 155.0Q801 203 805.5 291.0Q810 379 784 509Q759 636 721.0 717.0Q683 798 634.0 833.5Q585 869 530 858Q477 848 446.0 800.0Q415 752 411.0 664.0Q407 576 432 446Q456 320 494.5 238.5Q533 157 581.5 122.0Q630 87 686 97Z" transform="translate(-9.9281 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(8.1213) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M521 903V183Q521 148 528.5 133.0Q536 118 552 111L581 100Q613 84 613 53Q613 0 548 0H132Q99 0 83.5 13.5Q68 27 68 50Q68 67 77.5 79.5Q87 92 107 101L138 111Q155 117 162.0 132.5Q169 148 169 183V708Q169 736 161.0 748.5Q153 761 136 765L99 770Q79 776 70.5 786.5Q62 797 62 814Q62 834 73.5 846.0Q85 858 115 870L322 947Q365 964 392.5 971.5Q420 979 444 979Q482 979 501.5 957.5Q521 936 521 903ZM488 670 436 725 470 756Q603 878 698.0 929.5Q793 981 875 981Q1001 981 1072.0 896.0Q1143 811 1156 671L1207 184Q1211 149 1217.0 133.0Q1223 117 1240 111L1269 101Q1289 92 1298.5 79.5Q1308 67 1308 50Q1308 27 1292.5 13.5Q1277 0 1244 0H824Q758 0 758 53Q758 84 790 100L820 111Q837 118 846.0 133.5Q855 149 851 184L806 621Q798 697 768.5 734.5Q739 772 680 772Q644 772 604.5 754.5Q565 737 526 703Z" transform="translate(-10.7847 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(20.6975) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M614 981Q776 981 898.0 917.0Q1020 853 1087.5 739.0Q1155 625 1155 474Q1155 333 1084.5 219.5Q1014 106 889.5 40.0Q765 -26 601 -26Q440 -26 318.0 38.5Q196 103 128.0 217.0Q60 331 60 480Q60 624 130.5 737.0Q201 850 325.5 915.5Q450 981 614 981ZM686 97Q739 107 770.0 155.0Q801 203 805.5 291.0Q810 379 784 509Q759 636 721.0 717.0Q683 798 634.0 833.5Q585 869 530 858Q477 848 446.0 800.0Q415 752 411.0 664.0Q407 576 432 446Q456 320 494.5 238.5Q533 157 581.5 122.0Q630 87 686 97Z" transform="translate(-9.9281 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(32.7625) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M614 981Q776 981 898.0 917.0Q1020 853 1087.5 739.0Q1155 625 1155 474Q1155 333 1084.5 219.5Q1014 106 889.5 40.0Q765 -26 601 -26Q440 -26 318.0 38.5Q196 103 128.0 217.0Q60 331 60 480Q60 624 130.5 737.0Q201 850 325.5 915.5Q450 981 614 981ZM686 97Q739 107 770.0 155.0Q801 203 805.5 291.0Q810 379 784 509Q759 636 721.0 717.0Q683 798 634.0 833.5Q585 869 530 858Q477 848 446.0 800.0Q415 752 411.0 664.0Q407 576 432 446Q456 320 494.5 238.5Q533 157 581.5 122.0Q630 87 686 97Z" transform="translate(-9.9281 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(45.1148) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M131 0Q97 0 82.5 13.5Q68 27 68 50Q68 67 77.5 80.0Q87 93 107 101L138 111Q155 117 162.0 132.5Q169 148 169 183V1228Q169 1256 161.0 1268.0Q153 1280 136 1284L99 1290Q79 1295 70.5 1306.0Q62 1317 62 1334Q62 1354 73.5 1366.0Q85 1378 115 1389L322 1467Q365 1483 392.5 1490.5Q420 1498 444 1498Q482 1498 501.5 1477.0Q521 1456 521 1422V183Q521 148 528.5 133.0Q536 118 552 111L581 100Q613 84 613 53Q613 0 548 0ZM418 434 812 753Q846 781 842.5 808.0Q839 835 801 848L770 858Q751 866 744.0 876.5Q737 887 737 905Q737 928 753.5 941.5Q770 955 798 955H1169Q1198 955 1214.5 942.0Q1231 929 1231 907Q1231 885 1217.5 870.0Q1204 855 1160 844Q1107 831 1063.5 807.0Q1020 783 956 732L459 339ZM800 700 1158 172Q1178 144 1193.5 130.5Q1209 117 1235 106Q1257 93 1268.5 78.5Q1280 64 1280 46Q1280 25 1263.5 12.5Q1247 0 1219 0H779Q754 0 739.0 13.5Q724 27 724 49Q724 64 730.5 74.0Q737 84 753 93L779 102Q801 111 803.0 127.0Q805 143 780 180L569 492Z" transform="translate(-10.4094 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(180) scale(1)"><g transform="translate(0 0) rotate(-46.4051) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M484 538Q484 687 524.5 785.5Q565 884 632.0 932.5Q699 981 776 981Q877 981 931.0 922.5Q985 864 985 749Q985 639 940.0 586.0Q895 533 824 533Q752 533 715.0 571.0Q678 609 678 676V715Q677 744 665.0 758.5Q653 773 626 773Q598 773 574.5 749.5Q551 726 536.0 677.0Q521 628 521 548ZM499 903 521 683V183Q521 152 531.5 138.0Q542 124 575 118L656 104Q683 99 695.5 86.5Q708 74 708 51Q708 27 691.0 13.5Q674 0 642 0H132Q99 0 83.5 13.5Q68 27 68 50Q68 67 77.5 80.0Q87 93 108 101L138 111Q155 117 162.0 132.5Q169 148 169 183V705Q169 733 161.0 745.5Q153 758 136 762L99 767Q79 773 70.5 783.5Q62 794 62 811Q62 831 73.5 843.5Q85 856 116 867L316 942Q376 965 402.5 971.5Q429 978 444 978Q468 978 481.0 961.0Q494 944 499 903Z" transform="translate(-8.2476 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(-35.6254) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M674 132V153L649 156V778Q649 832 621.0 863.0Q593 894 543 894Q500 894 474.5 875.0Q449 856 449 827V728Q449 656 400.0 617.0Q351 578 262 578Q186 578 147.5 611.5Q109 645 109 706Q109 770 165.0 833.0Q221 896 331.5 938.0Q442 980 607 980Q804 980 900.5 904.0Q997 828 997 697V198Q997 174 1007.5 161.0Q1018 148 1038 148Q1058 148 1068.5 158.0Q1079 168 1088 178Q1094 184 1100.5 189.0Q1107 194 1116 194Q1131 194 1137.5 183.5Q1144 173 1144 156Q1144 117 1116.5 75.0Q1089 33 1034.0 3.5Q979 -26 897 -26Q797 -26 735.5 17.5Q674 61 674 132ZM70 211Q70 342 187.5 420.0Q305 498 517 498Q579 498 627.0 488.5Q675 479 708 462L680 387Q653 401 626.0 408.0Q599 415 567 415Q501 415 463.5 377.5Q426 340 426 271Q426 201 460.0 164.5Q494 128 548 128Q589 128 627.0 147.0Q665 166 688 197L711 129Q659 55 567.5 14.5Q476 -26 372 -26Q237 -26 153.5 40.5Q70 107 70 211Z" transform="translate(-9.4549 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(-23.536) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M784 171 773 174V1228Q773 1256 765.0 1268.0Q757 1280 740 1284L702 1290Q683 1295 674.0 1306.0Q665 1317 665 1334Q665 1354 676.5 1366.0Q688 1378 719 1389L925 1467Q969 1483 996.0 1490.5Q1023 1498 1048 1498Q1085 1498 1105.0 1477.0Q1125 1456 1125 1422V183Q1125 148 1132.0 132.5Q1139 117 1156 111L1186 101Q1207 93 1216.5 80.0Q1226 67 1226 50Q1226 27 1210.5 13.5Q1195 0 1161 0H928Q869 0 826.5 40.5Q784 81 784 141ZM60 448Q60 609 125.0 729.0Q190 849 302.0 915.0Q414 981 555 981Q675 981 765.5 927.5Q856 874 918 769L831 704Q783 778 732.0 812.0Q681 846 622 846Q564 846 519.5 808.5Q475 771 449.5 691.5Q424 612 424 485Q424 367 449.5 292.5Q475 218 519.0 182.5Q563 147 619 147Q683 147 737.0 187.5Q791 228 838 315L895 253Q814 123 709.0 48.5Q604 -26 473 -26Q354 -26 260.5 34.5Q167 95 113.5 202.0Q60 309 60 448Z" transform="translate(-10.4420 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(-13.8422) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M521 903V183Q521 148 528.5 132.5Q536 117 553 111L583 101Q604 93 613.0 80.0Q622 67 622 50Q622 27 606.5 13.5Q591 0 558 0H132Q99 0 83.5 13.5Q68 27 68 50Q68 67 77.5 79.5Q87 92 107 101L138 111Q155 117 162.5 132.5Q170 148 170 183V708Q170 736 161.5 748.5Q153 761 136 765L99 770Q79 776 70.5 786.5Q62 797 62 814Q62 834 73.5 846.0Q85 858 116 870L322 947Q368 964 394.5 971.5Q421 979 441 979Q481 979 501.0 957.5Q521 936 521 903ZM324 1099Q228 1099 171.5 1145.5Q115 1192 115 1271Q115 1349 171.5 1394.5Q228 1440 324 1440Q420 1440 476.5 1394.5Q533 1349 533 1271Q533 1192 476.5 1145.5Q420 1099 324 1099Z" transform="translate(-5.4413 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(-4.455) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M614 981Q776 981 898.0 917.0Q1020 853 1087.5 739.0Q1155 625 1155 474Q1155 333 1084.5 219.5Q1014 106 889.5 40.0Q765 -26 601 -26Q440 -26 318.0 38.5Q196 103 128.0 217.0Q60 331 60 480Q60 624 130.5 737.0Q201 850 325.5 915.5Q450 981 614 981ZM686 97Q739 107 770.0 155.0Q801 203 805.5 291.0Q810 379 784 509Q759 636 721.0 717.0Q683 798 634.0 833.5Q585 869 530 858Q477 848 446.0 800.0Q415 752 411.0 664.0Q407 576 432 446Q456 320 494.5 238.5Q533 157 581.5 122.0Q630 87 686 97Z" transform="translate(-9.9281 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(8.1213) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M521 903V183Q521 148 528.5 133.0Q536 118 552 111L581 100Q613 84 613 53Q613 0 548 0H132Q99 0 83.5 13.5Q68 27 68 50Q68 67 77.5 79.5Q87 92 107 101L138 111Q155 117 162.0 132.5Q169 148 169 183V708Q169 736 161.0 748.5Q153 761 136 765L99 770Q79 776 70.5 786.5Q62 797 62 814Q62 834 73.5 846.0Q85 858 115 870L322 947Q365 964 392.5 971.5Q420 979 444 979Q482 979 501.5 957.5Q521 936 521 903ZM488 670 436 725 470 756Q603 878 698.0 929.5Q793 981 875 981Q1001 981 1072.0 896.0Q1143 811 1156 671L1207 184Q1211 149 1217.0 133.0Q1223 117 1240 111L1269 101Q1289 92 1298.5 79.5Q1308 67 1308 50Q1308 27 1292.5 13.5Q1277 0 1244 0H824Q758 0 758 53Q758 84 790 100L820 111Q837 118 846.0 133.5Q855 149 851 184L806 621Q798 697 768.5 734.5Q739 772 680 772Q644 772 604.5 754.5Q565 737 526 703Z" transform="translate(-10.7847 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(20.6975) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M614 981Q776 981 898.0 917.0Q1020 853 1087.5 739.0Q1155 625 1155 474Q1155 333 1084.5 219.5Q1014 106 889.5 40.0Q765 -26 601 -26Q440 -26 318.0 38.5Q196 103 128.0 217.0Q60 331 60 480Q60 624 130.5 737.0Q201 850 325.5 915.5Q450 981 614 981ZM686 97Q739 107 770.0 155.0Q801 203 805.5 291.0Q810 379 784 509Q759 636 721.0 717.0Q683 798 634.0 833.5Q585 869 530 858Q477 848 446.0 800.0Q415 752 411.0 664.0Q407 576 432 446Q456 320 494.5 238.5Q533 157 581.5 122.0Q630 87 686 97Z" transform="translate(-9.9281 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(32.7625) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M614 981Q776 981 898.0 917.0Q1020 853 1087.5 739.0Q1155 625 1155 474Q1155 333 1084.5 219.5Q1014 106 889.5 40.0Q765 -26 601 -26Q440 -26 318.0 38.5Q196 103 128.0 217.0Q60 331 60 480Q60 624 130.5 737.0Q201 850 325.5 915.5Q450 981 614 981ZM686 97Q739 107 770.0 155.0Q801 203 805.5 291.0Q810 379 784 509Q759 636 721.0 717.0Q683 798 634.0 833.5Q585 869 530 858Q477 848 446.0 800.0Q415 752 411.0 664.0Q407 576 432 446Q456 320 494.5 238.5Q533 157 581.5 122.0Q630 87 686 97Z" transform="translate(-9.9281 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(45.1148) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M131 0Q97 0 82.5 13.5Q68 27 68 50Q68 67 77.5 80.0Q87 93 107 101L138 111Q155 117 162.0 132.5Q169 148 169 183V1228Q169 1256 161.0 1268.0Q153 1280 136 1284L99 1290Q79 1295 70.5 1306.0Q62 1317 62 1334Q62 1354 73.5 1366.0Q85 1378 115 1389L322 1467Q365 1483 392.5 1490.5Q420 1498 444 1498Q482 1498 501.5 1477.0Q521 1456 521 1422V183Q521 148 528.5 133.0Q536 118 552 111L581 100Q613 84 613 53Q613 0 548 0ZM418 434 812 753Q846 781 842.5 808.0Q839 835 801 848L770 858Q751 866 744.0 876.5Q737 887 737 905Q737 928 753.5 941.5Q770 955 798 955H1169Q1198 955 1214.5 942.0Q1231 929 1231 907Q1231 885 1217.5 870.0Q1204 855 1160 844Q1107 831 1063.5 807.0Q1020 783 956 732L459 339ZM800 700 1158 172Q1178 144 1193.5 130.5Q1209 117 1235 106Q1257 93 1268.5 78.5Q1280 64 1280 46Q1280 25 1263.5 12.5Q1247 0 1219 0H779Q754 0 739.0 13.5Q724 27 724 49Q724 64 730.5 74.0Q737 84 753 93L779 102Q801 111 803.0 127.0Q805 143 780 180L569 492Z" transform="translate(-10.4094 0) scale(0.0163157 -0.0163157)"/></g></g></g><circle cx="-105" cy="0" r="3.45" fill="#CFAD80"/><circle cx="105" cy="0" r="3.45" fill="#CFAD80"/></g></svg></div>
+        <button type="button" class="main-control" id="play" aria-label="Jazz abspielen" hidden>
+          <span class="play-symbol" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96"><title>radionook</title><g transform="translate(48 48) rotate(0) scale(1.0)"><circle cx="0" cy="0" r="48" fill="#CFAD80"/><circle r="44" fill="none" stroke="#755C43" stroke-width="0.8" opacity="0.38"/><path d="M -9 -16 Q -12 -17.5 -12 -13 L-12 13 Q-12 17.5 -8.7 16 L16 2.8 Q20 0 16 -2.8 Z" fill="#292E27"/></g></svg></span>
+          <span class="pause-symbol" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96"><title>radionook</title><g transform="translate(48 48) rotate(0) scale(1.0)"><circle cx="0" cy="0" r="48" fill="#CFAD80"/><circle r="44" fill="none" stroke="#755C43" stroke-width="0.8" opacity="0.38"/><rect x="-13" y="-15" width="9" height="30" rx="2.4" fill="#292E27" opacity="1"/><rect x="4" y="-15" width="9" height="30" rx="2.4" fill="#292E27" opacity="1"/></g></svg></span>
+        </button>
+      </div>
+      <div class="transport">
+        <div class="transport-cell transport-side">
+          <button type="button" class="skip" id="previous" aria-label="Vorheriger Sender" hidden>
+            <svg viewBox="0 0 14 22" aria-hidden="true" focusable="false"><path d="M11 3L3 11l8 8" stroke="#4D6144" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="transport-cell station-info">
+          <span class="status" id="status" role="status" aria-live="polite" hidden></span>
+          <a class="station-name" id="source-link" href="https://www.alrjazz.com/" target="_blank" rel="noopener noreferrer">ALR Jazz Radio</a>
+        </div>
+        <div class="transport-cell transport-side">
+          <button type="button" class="skip" id="next" aria-label="Nächster Sender" hidden>
+            <svg viewBox="0 0 14 22" aria-hidden="true" focusable="false"><path d="M3 3l8 8-8 8" stroke="#4D6144" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="genres" id="genres" role="group" aria-label="Musikauswahl" hidden>
+        <div class="genre-cell"><button type="button" class="genre is-selected" id="genre-0" aria-pressed="true"><span>Jazz</span></button></div>
+        <div class="genre-cell"><button type="button" class="genre is-pending" id="genre-1" aria-pressed="false"><span>Lounge</span></button></div>
+        <div class="genre-cell"><button type="button" class="genre is-pending" id="genre-2" aria-pressed="false"><span>Klassik</span></button></div>
+      </div>
+      <noscript><p class="no-script">Aktiviere JavaScript oder <a href="https://www.alrjazz.com/">höre beim Sender</a>.</p></noscript>
+    </main>
+      <button type="button" class="native-toggle" id="native-toggle" aria-expanded="false" aria-controls="audio-wrap" hidden>Standardplayer</button>
+      <div class="audio-wrap" id="audio-wrap" hidden>
+        <audio id="audio" controls preload="none">Dein Browser unterstützt HTML5-Audio nicht.</audio>
+      </div>
+  </div>
+  </div>
+  <script>
+    (function () {
+      "use strict";
+      /* Offizielle Quellen:
+         ALR: https://www.alrjazz.com/2019/06/blog-post.html (Einbettungsanleitung)
+         FluxFM: https://www.fluxfm.de/p/fuer-externe-player-1WZbsCt1TTDNUAfTWhwdZe
+         Swiss Classic: https://www.radioswissclassic.ch/de/empfang/internet
+         Nur nach geklärter Einbettungsberechtigung eine offizielle HTTPS-Streamadresse eintragen.
+         Leerer Stream = nur offizieller Senderlink. Keine eigenen Musikdateien und kein Proxy.
+         iOS-10-Gerätetest vor Veröffentlichung erforderlich. */
+      var stations = [
+        { name: "Jazz", station: "ALR Jazz Radio", site: "https://www.alrjazz.com/",
+          stream: "https://radio30.virtualtronics.com/proxy/abaco?mp=/stream" },
+        { name: "Lounge", station: "FluxLounge", site: "https://www.fluxfm.de/p/fuer-externe-player-1WZbsCt1TTDNUAfTWhwdZe",
+          stream: "" },
+        { name: "Klassik", station: "Radio Swiss Classic", site: "https://www.radioswissclassic.ch/de/empfang/internet",
+          stream: "" }
+      ];
+      var audio = document.getElementById("audio");
+      var play = document.getElementById("play");
+      var disc = document.getElementById("record-disc");
+      var source = document.getElementById("source-link");
+      var status = document.getElementById("status");
+      var wrap = document.getElementById("audio-wrap");
+      var nativeToggle = document.getElementById("native-toggle");
+      var current = 0, attempt = 0, pending = false, nativeOpen = false;
+      var timer = null, i;
+
+      /* Zustandsmeldungen ersetzen den Sendernamen, statt das Layout zu verschieben. */
+      function message(value, showLink) {
+        status.textContent = value || "";
+        status.hidden = !value;
+        source.hidden = !!value && !showLink;
+        source.className = "station-name" + (value && showLink ? " is-secondary" : "");
+        source.textContent = value && showLink ? stations[current].station + " ↗" : stations[current].station;
+      }
+      function spin(playing) { disc.className = "record-disc" + (playing ? " is-spinning" : ""); }
+      function paintPlaying(playing) {
+        play.className = "main-control" + (playing ? " is-playing" : "");
+        play.setAttribute("aria-label", play.disabled ? stations[current].name + " noch nicht verfügbar" : stations[current].name + (playing ? " pausieren" : " abspielen"));
+      }
+      function clearTimer() { if (timer !== null) { window.clearTimeout(timer); timer = null; } }
+      function stop(disconnect) {
+        attempt += 1;
+        pending = false;
+        clearTimer();
+        audio.pause();
+        if (disconnect && audio.getAttribute("src")) {
+          audio.removeAttribute("src");
+          audio.load();
+        }
+        paintPlaying(false);
+        spin(false);
+      }
+      function updateNative() {
+        var available = !!stations[current].stream;
+        wrap.hidden = !(nativeOpen && available);
+        nativeToggle.hidden = !available;
+        nativeToggle.setAttribute("aria-expanded", wrap.hidden ? "false" : "true");
+        nativeToggle.textContent = wrap.hidden ? "Standardplayer" : "Standardplayer ausblenden";
+      }
+      function syncSelection() {
+        var item = stations[current], button, j;
+        source.href = item.site;
+        play.disabled = !item.stream;
+        for (j = 0; j < stations.length; j += 1) {
+          button = document.getElementById("genre-" + j);
+          button.className = "genre" + (!stations[j].stream ? " is-pending" : "") + (j === current ? " is-selected" : "");
+          button.setAttribute("aria-pressed", j === current ? "true" : "false");
+          button.setAttribute("aria-label", stations[j].name + (stations[j].stream ? "" : " – direkte Wiedergabe noch nicht verfügbar"));
+        }
+        paintPlaying(false);
+        spin(false);
+        message(item.stream ? "" : "Noch nicht verfügbar.", !item.stream);
+        updateNative();
+      }
+      function fail(token) {
+        if (token !== attempt) { return; }
+        stop(true);
+        message(navigator.onLine === false ? "Du bist offline." : "Sender nicht erreichbar.", true);
+      }
+      function armTimeout() {
+        var token = attempt;
+        clearTimer();
+        timer = window.setTimeout(function () { if (pending) { fail(token); } }, 25000);
+      }
+      function start() {
+        var token, result, item = stations[current];
+        if (!item.stream) { message("Noch nicht verfügbar.", true); return; }
+        if (navigator.onLine === false) { message("Du bist offline.", true); return; }
+        token = ++attempt;
+        pending = true;
+        spin(false);
+        message("Verbinde …");
+        paintPlaying(true);
+        if (!audio.getAttribute("src") || audio.error) { audio.setAttribute("src", item.stream); }
+        armTimeout();
+        try {
+          result = audio.play();
+          if (result && typeof result.catch === "function") {
+            result.catch(function () { fail(token); });
+          }
+        } catch (error) { fail(token); }
+      }
+      function select(index) {
+        index = (index + stations.length) % stations.length;
+        if (index === current) {
+          if (stations[current].stream && !pending && audio.paused) { start(); }
+          return;
+        }
+        stop(true);
+        current = index;
+        syncSelection();
+        if (stations[current].stream) { start(); }
+        updateMediaSession();
+      }
+      function bindGenre(index) {
+        document.getElementById("genre-" + index).addEventListener("click", function () { select(index); }, false);
+      }
+      function toggle() {
+        if (pending || !audio.paused) {
+          stop(false);
+          message("");
+        } else { start(); }
+      }
+      play.addEventListener("click", toggle, false);
+      document.getElementById("previous").addEventListener("click", function () { select(current - 1); }, false);
+      document.getElementById("next").addEventListener("click", function () { select(current + 1); }, false);
+      for (i = 0; i < stations.length; i += 1) { bindGenre(i); }
+
+      audio.addEventListener("play", function () {
+        if (audio.getAttribute("src") && !audio.paused) {
+          pending = true; paintPlaying(true); message("Verbinde …"); armTimeout();
+        }
+      }, false);
+      audio.addEventListener("playing", function () {
+        if (audio.getAttribute("src") && !audio.paused) {
+          pending = false; clearTimer(); paintPlaying(true); spin(true); message(""); updateMediaSession();
+        }
+      }, false);
+      audio.addEventListener("pause", function () {
+        if (audio.getAttribute("src") && audio.paused && !audio.error) {
+          pending = false; clearTimer(); paintPlaying(false); spin(false); message("");
+        }
+      }, false);
+      audio.addEventListener("waiting", function () {
+        if (audio.getAttribute("src") && !audio.paused) {
+          pending = true; spin(false); message("Verbinde …"); armTimeout();
+        }
+      }, false);
+      audio.addEventListener("error", function () {
+        if (audio.getAttribute("src") && audio.error) { fail(attempt); }
+      }, false);
+      audio.addEventListener("ended", function () {
+        stop(true); message("Sender nicht erreichbar.", true);
+      }, false);
+      nativeToggle.addEventListener("click", function () {
+        nativeOpen = !nativeOpen;
+        if (nativeOpen && stations[current].stream && !audio.getAttribute("src")) {
+          audio.setAttribute("src", stations[current].stream);
+        }
+        updateNative();
+      }, false);
+      /* Neuere Browser: optionale Anzeige/Bedienung am Sperrbildschirm.
+         iOS 10 besitzt diese API nicht; native Safari-Audiowiedergabe bleibt davon unabhängig. */
+      function updateMediaSession() {
+        if (!navigator.mediaSession || typeof window.MediaMetadata !== "function") { return; }
+        try {
+          navigator.mediaSession.metadata = new window.MediaMetadata({
+            title: stations[current].station, artist: stations[current].name, album: "radionook"
+          });
+        } catch (ignore) {}
+      }
+      function mediaAction(action, callback) {
+        if (navigator.mediaSession && typeof navigator.mediaSession.setActionHandler === "function") {
+          try { navigator.mediaSession.setActionHandler(action, callback); } catch (ignore) {}
+        }
+      }
+      mediaAction("play", function () { if (!pending && audio.paused) { start(); } });
+      mediaAction("pause", function () { stop(false); message(""); });
+      mediaAction("previoustrack", function () { select(current - 1); });
+      mediaAction("nexttrack", function () { select(current + 1); });
+      syncSelection();
+      play.hidden = false;
+      document.getElementById("previous").hidden = false;
+      document.getElementById("next").hidden = false;
+      document.getElementById("genres").hidden = false;
+    }());
+  </script>
+</body>
+</html>
