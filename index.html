@@ -3,389 +3,334 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="radionook">
-  <meta name="theme-color" content="#F2EFE6">
-  <meta name="description" content="A cozy little corner of the internet.">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="theme-color" content="#F6EDE0">
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="no-referrer">
   <title>radionook</title>
-  <link rel="icon" type="image/png" href="data:image/png;base64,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">
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="data:image/png;base64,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">
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon.png?v=5">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=5">
   <style>
     * { box-sizing: border-box; }
     html { -webkit-text-size-adjust: 100%; }
-    body {
-      margin: 0;
-      color: #292E27;
-      background: #E1E5D9;
-      font: 16px/1.35 -apple-system, Helvetica, Arial, sans-serif;
-    }
+    body { margin: 0; background: #DFE1D1; color: #51392D; font: 16px/1.45 -apple-system, Helvetica, Arial, sans-serif; }
     button, a { -webkit-tap-highlight-color: transparent; }
-    button {
-      font: inherit; color: inherit; background: none;
-      border: 0; padding: 0; cursor: pointer;
-      -webkit-appearance: none; appearance: none;
-    }
-    a { color: inherit; }
-    button:focus, a:focus { outline: 2px solid #687C5C; outline-offset: 3px; }
+    button { font: inherit; color: inherit; border: 0; padding: 0; background: transparent; cursor: pointer; -webkit-appearance: none; }
+    a { color: #755B49; }
+    button:focus, a:focus { outline: 2px solid #788661; outline-offset: 3px; }
     [hidden] { display: none !important; }
-    .visually-hidden {
-      position: absolute; width: 1px; height: 1px; padding: 0;
-      margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0;
-    }
-    .stage {
-      min-height: 100vh;
-      display: -webkit-flex; display: flex;
-      -webkit-align-items: center; align-items: center;
-      -webkit-justify-content: center; justify-content: center;
-      padding: 24px 12px;
-    }
-    .radio-unit { width: 364px; max-width: 100%; margin: 0 auto; }
-    .radio {
-      width: 364px; max-width: 100%; min-height: 516px;
-      padding: 38px 22px 15px;
-      background: #F2EFE6;
-      box-shadow: 0 2px 6px rgba(41,46,39,.12), 0 5px 13px rgba(41,46,39,.07);
-    }
-    .cup { width: 58px; margin: 0 auto; color: #4D6144; }
-    .cup svg { width: 100%; height: auto; display: block; }
-    .turntable {
-      position: relative; width: 280px; max-width: 100%;
-      margin: 27px auto 0;
-    }
-    .turntable::before { content: ""; display: block; padding-top: 100%; }
-    .record-disc {
-      position: absolute; left: 0; right: 0; top: 0; bottom: 0;
-      -webkit-animation: turn 90s linear infinite;
-      animation: turn 90s linear infinite;
-      -webkit-animation-play-state: paused; animation-play-state: paused;
-      -webkit-transform-origin: 50% 50%; transform-origin: 50% 50%;
-      pointer-events: none;
-    }
-    .record-disc svg { display: block; height: 100%; width: 100%; }
-    .record-disc.is-spinning {
-      -webkit-animation-play-state: running; animation-play-state: running;
-    }
-    @-webkit-keyframes turn {
-      from { -webkit-transform: rotate(0deg); }
-      to { -webkit-transform: rotate(360deg); }
-    }
-    @keyframes turn {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .record-disc, .record-disc.is-spinning {
-        -webkit-animation: none; animation: none;
-      }
-    }
-    .main-control {
-      position: absolute; z-index: 1; width: 96px; height: 96px;
-      top: 50%; left: 50%; margin: -48px 0 0 -48px;
-      border-radius: 50%;
-    }
-    .main-control span { display: block; width: 100%; height: 100%; }
-    .main-control svg { display: block; height: 100%; width: 100%; }
-    .main-control .pause-symbol, .main-control.is-playing .play-symbol { display: none; }
-    .main-control.is-playing .pause-symbol { display: block; }
-    .main-control:active { opacity: .83; }
-    .main-control:disabled { opacity: .58; cursor: default; }
-    .transport {
-      display: table; table-layout: fixed; width: 100%;
-      min-height: 54px; margin: 20px 0 0;
-    }
-    .transport-cell { display: table-cell; vertical-align: middle; text-align: center; height: 54px; }
-    .transport-side { width: 48px; }
-    .skip {
-      display: inline-block; width: 48px; height: 48px; position: relative;
-      color: #4D6144;
-    }
-    .skip svg { position: absolute; left: 17px; top: 13px; width: 14px; height: 22px; }
-    .station-info { position: relative; padding: 0 2px; }
-    .station-name {
-      font: normal 22px/1.14 Georgia, "Times New Roman", serif;
-      text-decoration: none; display: inline-block;
-    }
-    .station-name.is-secondary {
-      font: 12px/1.15 -apple-system, Helvetica, Arial, sans-serif;
-      text-decoration: underline; color: #4D6144;
-      display: block; margin-top: 4px;
-    }
-    .status { display: block; font: normal 17px/1.15 Georgia, "Times New Roman", serif; }
-    .genres { display: table; table-layout: fixed; width: 100%; margin-top: 5px; }
-    .genre-cell { display: table-cell; text-align: center; }
-    .genre {
-      display: block; width: 100%; min-height: 48px;
-      font-size: 15px; line-height: 20px; color: #292E27;
-      text-align: center; padding: 10px 0 12px;
-    }
-    .genre span { position: relative; display: inline-block; }
-    .genre.is-selected { font-weight: bold; }
-    .genre.is-selected span:after {
-      content: ""; height: 3px; background: #4D6144; border-radius: 2px;
-      position: absolute; left: 0; right: 0; bottom: -7px;
-    }
-    .genre.is-pending { color: #62685D; }
-    .genre.is-pending.is-selected span:after { background: #687C5C; }
-    .native-toggle {
-      color: #62685D; display: block; margin: 2px auto 0;
-      font-size: 11px; min-height: 44px; padding: 6px 12px;
-      text-decoration: underline;
-    }
-    .audio-wrap { margin: 5px 15px 10px; }
-    audio { display: block; width: 100%; }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+    .stage { min-height: 100vh; display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: center; justify-content: center; padding: 36px 24px; }
+    .radio-shell { width: 842px; max-width: 100%; padding: 27px 60px 12px; background: #F6EDE0; border: 1px solid #DACAB6; border-radius: 7px; box-shadow: 0 7px 0 rgba(81,57,45,.045); }
+    .brand { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; margin: 0 0 15px; }
+    .brand-mark { display: block; width: 53px; height: 53px; margin-right: 10px; -webkit-flex-shrink: 0; flex-shrink: 0; }
+    .brand h1 { width: 246px; max-width: 80%; margin: 0; line-height: 1; }
+    .brand svg { display: block; width: 100%; height: auto; }
+    .main { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: space-between; justify-content: space-between; min-height: 337px; }
+    .record-wrap { width: 320px; max-width: 49%; position: relative; margin: 0 18px 0 20px; -webkit-flex-shrink: 0; flex-shrink: 0; }
+    .record-wrap:before { content: ""; display: block; padding-top: 100%; }
+    .record-disc, .cup-layer { position: absolute; top: 0; right: 0; bottom: 0; left: 0; pointer-events: none; }
+    .record-disc { -webkit-animation: turn 32s linear infinite; animation: turn 32s linear infinite; -webkit-animation-play-state: paused; animation-play-state: paused; -webkit-transform-origin: 50% 50%; transform-origin: 50% 50%; }
+    .record-disc.is-spinning { -webkit-animation-play-state: running; animation-play-state: running; }
+    .record-disc svg, .cup-layer svg { display: block; width: 100%; height: 100%; }
+    .cup-layer { z-index: 1; }
+    @-webkit-keyframes turn { from { -webkit-transform: rotate(0deg); } to { -webkit-transform: rotate(360deg); } }
+    @keyframes turn { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .record-disc, .record-disc.is-spinning { -webkit-animation: none; animation: none; } }
+    .play-button { position: absolute; z-index: 2; left: 34%; top: 34%; width: 32%; height: 32%; border-radius: 50%; background: #E9D1B4; }
+    .play-button:active { background: #DFC19D; }
+    .play-button svg { width: 100%; height: 100%; display: block; }
+    .play-button .pause-symbol, .play-button.is-active .play-symbol { display: none; }
+    .play-button.is-active .pause-symbol { display: block; }
+    .receiver { width: 285px; max-width: 44%; min-width: 0; margin: 0 0 0 22px; }
+    .station-title { color: #51392D; font: bold 49px/1.06 Georgia, serif; margin: 0 0 9px; overflow-wrap: break-word; }
+    .station-title svg { display: block; width: 120px; max-width: 100%; height: auto; }
+    .source { display: inline-block; font-size: 17px; line-height: 1.3; min-height: 32px; padding: 5px 0; text-decoration: none; }
+    .source:hover, .source:focus { text-decoration: underline; }
+    .source:after { content: " \2197"; }
+    .status { display: -webkit-flex; display: flex; -webkit-align-items: flex-start; align-items: flex-start; border-top: 1px solid #DCCCB8; margin: 13px 0 0; padding: 17px 0 0; min-height: 52px; color: #666D50; font-size: 14px; line-height: 1.4; }
+    .status-dot { display: inline-block; width: 9px; height: 9px; margin: 5px 9px 0 1px; border-radius: 50%; background: #999B83; -webkit-flex-shrink: 0; flex-shrink: 0; }
+    .status[data-state="playing"] .status-dot { background: #788661; }
+    .status[data-state="connecting"] { color: #755B49; }
+    .status[data-state="connecting"] .status-dot { background: #CDA16D; }
+    .status[data-state="error"] { color: #8A4F38; }
+    .status[data-state="error"] .status-dot { background: #B86B54; }
+    .transport { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: space-between; justify-content: space-between; margin: 6px 0; }
+    .skip { display: inline-block; width: 48px; height: 48px; border: 1px solid #DCCCB8; border-radius: 50%; }
+    .skip svg { display: block; width: 22px; height: 22px; margin: auto; }
+    .picker { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; -webkit-justify-content: center; justify-content: center; margin: 8px 0 0; }
+    .picker button { padding: 9px 12px; min-height: 44px; margin: 3px; border-radius: 4px; border: 1px solid #DCCCB8; font-size: 14px; }
+    .picker button.is-selected { background: #DFE1D1; border-color: #BFC4A4; font-weight: bold; }
+    .footer { margin: 5px 0 0; text-align: center; }
+    .info-toggle { color: #755B49; font-size: 12px; min-height: 44px; text-decoration: underline; text-underline-offset: 2px; padding: 0 12px; }
+    .info { border-top: 1px solid #DCCCB8; margin-top: 7px; text-align: left; padding: 12px 0; color: #755B49; font-size: 13px; overflow-wrap: break-word; }
+    .info h2 { font: bold 18px/1.25 Georgia, serif; color: #51392D; margin: 0 0 8px; }
+    .info p { margin: 8px 0; }
+    .audio-element { position: absolute; left: 0; top: 0; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
     .no-script { font-size: 13px; text-align: center; }
-    @media (max-width: 480px) {
-      body { background: #F2EFE6; }
-      .stage {
-        display: block; min-height: 0; padding: 0;
-      }
-      .radio-unit { width: 100%; max-width: 364px; }
-      .radio {
-        width: 100%; max-width: 364px; min-height: 0;
-        margin: 0 auto; padding: 42px 20px 0;
-        box-shadow: none;
-      }
-      .cup { width: 67px; }
-      .turntable { margin-top: 31px; }
-      .transport { margin-top: 27px; }
-      .genres { margin-top: 9px; }
+    @media (max-width: 700px) {
+      body { background: #F6EDE0; }
+      .stage { display: block; min-height: 0; padding: 0; }
+      .radio-shell { width: 100%; max-width: 420px; margin: 0 auto; padding: 25px 16px 8px; border: 0; border-radius: 0; box-shadow: none; }
+      .brand { -webkit-justify-content: center; justify-content: center; margin: 0 0 25px; }
+      .brand-mark { display: none; }
+      .brand h1 { width: 194px; max-width: 85%; }
+      .main { display: block; text-align: center; min-height: 0; }
+      .record-wrap { width: 252px; max-width: 100%; margin: 0 auto; }
+      .receiver { width: 100%; max-width: 100%; margin: 21px auto 0; }
+      .station-title { font-size: 31px; margin: 0 0 3px; }
+      .station-title svg { width: 72px; margin: 0 auto; }
+      .source { font-size: 14px; min-height: 44px; padding: 12px 8px; }
+      .status { border-top: none; margin: 0; padding: 0; min-height: 25px; -webkit-justify-content: center; justify-content: center; font-size: 13px; }
+      .footer { margin: 0; }
+      .transport { max-width: 235px; margin: 6px auto; }
+      .info { padding: 12px 5px; }
     }
-    @media (max-width: 480px) and (max-height: 510px) {
-      .radio { padding-top: 22px; padding-bottom: 0; }
-      .cup { width: 57px; }
-      .turntable { width: 234px; margin-top: 19px; }
-      .main-control { width: 86px; height: 86px; margin: -43px 0 0 -43px; }
-      .transport { margin-top: 17px; }
-      .genres { margin-top: 5px; }
+    @media (max-width: 700px) and (max-height: 510px) {
+      .radio-shell { padding-top: 17px; }
+      .brand { margin-bottom: 16px; }
+      .brand h1 { width: 180px; }
+      .record-wrap { width: 231px; }
+      .receiver { margin-top: 12px; }
     }
-    @media (max-width: 300px) {
-      .radio { padding-left: 12px; padding-right: 12px; }
-      .station-name { font-size: 20px; }
-      .transport-side, .skip { width: 44px; }
-      .skip svg { left: 15px; }
-    }
-    @media (min-width: 481px) and (max-height: 575px) {
-      .stage { padding: 12px; }
-      .radio { padding-top: 22px; min-height: 0; }
-      .turntable { width: 234px; margin-top: 19px; }
-      .main-control { width: 86px; height: 86px; margin: -43px 0 0 -43px; }
-      .transport { margin-top: 16px; }
+    @media (max-width: 700px) and (max-height: 410px) {
+      .radio-shell { padding-top: 12px; }
+      .brand { margin-bottom: 8px; }
+      .record-wrap { width: 198px; }
+      .receiver { margin-top: 8px; }
     }
   </style>
 </head>
 <body>
   <div class="stage">
-  <div class="radio-unit">
-    <main class="radio">
-      <h1 class="visually-hidden">radionook</h1>
-      <div class="cup" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="160" height="74" viewBox="0 0 160 74"><title>radionook</title><g transform="translate(80 37) rotate(0) scale(1.0)"><path d="M -22 3.15 A 77 15.5 0 1 0 22 3.15" stroke="#4D6144" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.8"/><path d="M -22 7.82 A 58 11.0 0 1 0 22 7.82" stroke="#4D6144" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.9"/><path d="M -22 12.55 A 39 6.6 0 1 0 22 12.55" stroke="#4D6144" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"/><path d="M 33 -21 C 63 -39 70 3 30 4" stroke="#4D6144" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/><path d="M-47 -31 Q-47 -34 -44 -34 H34 Q37 -34 37 -31 C36 -9 26 9 10 15 Q9 18 6 18 H-16 Q-19 18 -20 15 C-36 9 -46 -10 -47 -31Z" fill="#4D6144"/></g></svg></div>
-      <div class="turntable">
-        <div class="record-disc" id="record-disc" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280"><title>radionook</title><g transform="translate(140 140) rotate(0) scale(1.0)"><circle cx="0" cy="0" r="140" fill="#4D6144"/><circle r="139.3" fill="none" stroke="#292E27" stroke-width="1.3" opacity="0.45"/><circle r="136.7" fill="none" stroke="#E1E5D9" stroke-width="0.85" opacity="0.25"/><circle r="133.0" fill="none" stroke="#E1E5D9" stroke-width="1" opacity="0.105"/><circle r="130.3" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="127.6" fill="none" stroke="#E1E5D9" stroke-width="0.7" opacity="0.105"/><circle r="124.9" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="122.2" fill="none" stroke="#E1E5D9" stroke-width="1" opacity="0.105"/><circle r="92.5" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="89.8" fill="none" stroke="#E1E5D9" stroke-width="1" opacity="0.105"/><circle r="87.1" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="84.4" fill="none" stroke="#E1E5D9" stroke-width="0.7" opacity="0.105"/><circle r="81.7" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="79.0" fill="none" stroke="#E1E5D9" stroke-width="1" opacity="0.105"/><circle r="76.3" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="73.6" fill="none" stroke="#E1E5D9" stroke-width="0.7" opacity="0.105"/><circle r="70.9" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="68.2" fill="none" stroke="#E1E5D9" stroke-width="1" opacity="0.105"/><circle r="65.5" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="62.8" fill="none" stroke="#E1E5D9" stroke-width="0.7" opacity="0.105"/><circle r="60.1" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="57.4" fill="none" stroke="#E1E5D9" stroke-width="1" opacity="0.105"/><circle r="54.7" fill="none" stroke="#292E27" stroke-width="0.7" opacity="0.16"/><circle r="52.0" fill="none" stroke="#E1E5D9" stroke-width="0.7" opacity="0.105"/><circle r="124" fill="none" stroke="#292E27" stroke-width="0.85" opacity="0.33"/><circle r="90" fill="none" stroke="#292E27" stroke-width="0.8" opacity="0.25"/><circle r="55" fill="none" stroke="#F2EFE6" stroke-width="1" opacity="0.23"/><circle r="52" fill="none" stroke="#292E27" stroke-width="1" opacity="0.35"/><g transform="translate(0 0) rotate(-46.4051) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M484 538Q484 687 524.5 785.5Q565 884 632.0 932.5Q699 981 776 981Q877 981 931.0 922.5Q985 864 985 749Q985 639 940.0 586.0Q895 533 824 533Q752 533 715.0 571.0Q678 609 678 676V715Q677 744 665.0 758.5Q653 773 626 773Q598 773 574.5 749.5Q551 726 536.0 677.0Q521 628 521 548ZM499 903 521 683V183Q521 152 531.5 138.0Q542 124 575 118L656 104Q683 99 695.5 86.5Q708 74 708 51Q708 27 691.0 13.5Q674 0 642 0H132Q99 0 83.5 13.5Q68 27 68 50Q68 67 77.5 80.0Q87 93 108 101L138 111Q155 117 162.0 132.5Q169 148 169 183V705Q169 733 161.0 745.5Q153 758 136 762L99 767Q79 773 70.5 783.5Q62 794 62 811Q62 831 73.5 843.5Q85 856 116 867L316 942Q376 965 402.5 971.5Q429 978 444 978Q468 978 481.0 961.0Q494 944 499 903Z" transform="translate(-8.2476 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(-35.6254) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M674 132V153L649 156V778Q649 832 621.0 863.0Q593 894 543 894Q500 894 474.5 875.0Q449 856 449 827V728Q449 656 400.0 617.0Q351 578 262 578Q186 578 147.5 611.5Q109 645 109 706Q109 770 165.0 833.0Q221 896 331.5 938.0Q442 980 607 980Q804 980 900.5 904.0Q997 828 997 697V198Q997 174 1007.5 161.0Q1018 148 1038 148Q1058 148 1068.5 158.0Q1079 168 1088 178Q1094 184 1100.5 189.0Q1107 194 1116 194Q1131 194 1137.5 183.5Q1144 173 1144 156Q1144 117 1116.5 75.0Q1089 33 1034.0 3.5Q979 -26 897 -26Q797 -26 735.5 17.5Q674 61 674 132ZM70 211Q70 342 187.5 420.0Q305 498 517 498Q579 498 627.0 488.5Q675 479 708 462L680 387Q653 401 626.0 408.0Q599 415 567 415Q501 415 463.5 377.5Q426 340 426 271Q426 201 460.0 164.5Q494 128 548 128Q589 128 627.0 147.0Q665 166 688 197L711 129Q659 55 567.5 14.5Q476 -26 372 -26Q237 -26 153.5 40.5Q70 107 70 211Z" transform="translate(-9.4549 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(-23.536) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M784 171 773 174V1228Q773 1256 765.0 1268.0Q757 1280 740 1284L702 1290Q683 1295 674.0 1306.0Q665 1317 665 1334Q665 1354 676.5 1366.0Q688 1378 719 1389L925 1467Q969 1483 996.0 1490.5Q1023 1498 1048 1498Q1085 1498 1105.0 1477.0Q1125 1456 1125 1422V183Q1125 148 1132.0 132.5Q1139 117 1156 111L1186 101Q1207 93 1216.5 80.0Q1226 67 1226 50Q1226 27 1210.5 13.5Q1195 0 1161 0H928Q869 0 826.5 40.5Q784 81 784 141ZM60 448Q60 609 125.0 729.0Q190 849 302.0 915.0Q414 981 555 981Q675 981 765.5 927.5Q856 874 918 769L831 704Q783 778 732.0 812.0Q681 846 622 846Q564 846 519.5 808.5Q475 771 449.5 691.5Q424 612 424 485Q424 367 449.5 292.5Q475 218 519.0 182.5Q563 147 619 147Q683 147 737.0 187.5Q791 228 838 315L895 253Q814 123 709.0 48.5Q604 -26 473 -26Q354 -26 260.5 34.5Q167 95 113.5 202.0Q60 309 60 448Z" transform="translate(-10.4420 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(-13.8422) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M521 903V183Q521 148 528.5 132.5Q536 117 553 111L583 101Q604 93 613.0 80.0Q622 67 622 50Q622 27 606.5 13.5Q591 0 558 0H132Q99 0 83.5 13.5Q68 27 68 50Q68 67 77.5 79.5Q87 92 107 101L138 111Q155 117 162.5 132.5Q170 148 170 183V708Q170 736 161.5 748.5Q153 761 136 765L99 770Q79 776 70.5 786.5Q62 797 62 814Q62 834 73.5 846.0Q85 858 116 870L322 947Q368 964 394.5 971.5Q421 979 441 979Q481 979 501.0 957.5Q521 936 521 903ZM324 1099Q228 1099 171.5 1145.5Q115 1192 115 1271Q115 1349 171.5 1394.5Q228 1440 324 1440Q420 1440 476.5 1394.5Q533 1349 533 1271Q533 1192 476.5 1145.5Q420 1099 324 1099Z" transform="translate(-5.4413 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(-4.455) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M614 981Q776 981 898.0 917.0Q1020 853 1087.5 739.0Q1155 625 1155 474Q1155 333 1084.5 219.5Q1014 106 889.5 40.0Q765 -26 601 -26Q440 -26 318.0 38.5Q196 103 128.0 217.0Q60 331 60 480Q60 624 130.5 737.0Q201 850 325.5 915.5Q450 981 614 981ZM686 97Q739 107 770.0 155.0Q801 203 805.5 291.0Q810 379 784 509Q759 636 721.0 717.0Q683 798 634.0 833.5Q585 869 530 858Q477 848 446.0 800.0Q415 752 411.0 664.0Q407 576 432 446Q456 320 494.5 238.5Q533 157 581.5 122.0Q630 87 686 97Z" transform="translate(-9.9281 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(8.1213) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M521 903V183Q521 148 528.5 133.0Q536 118 552 111L581 100Q613 84 613 53Q613 0 548 0H132Q99 0 83.5 13.5Q68 27 68 50Q68 67 77.5 79.5Q87 92 107 101L138 111Q155 117 162.0 132.5Q169 148 169 183V708Q169 736 161.0 748.5Q153 761 136 765L99 770Q79 776 70.5 786.5Q62 797 62 814Q62 834 73.5 846.0Q85 858 115 870L322 947Q365 964 392.5 971.5Q420 979 444 979Q482 979 501.5 957.5Q521 936 521 903ZM488 670 436 725 470 756Q603 878 698.0 929.5Q793 981 875 981Q1001 981 1072.0 896.0Q1143 811 1156 671L1207 184Q1211 149 1217.0 133.0Q1223 117 1240 111L1269 101Q1289 92 1298.5 79.5Q1308 67 1308 50Q1308 27 1292.5 13.5Q1277 0 1244 0H824Q758 0 758 53Q758 84 790 100L820 111Q837 118 846.0 133.5Q855 149 851 184L806 621Q798 697 768.5 734.5Q739 772 680 772Q644 772 604.5 754.5Q565 737 526 703Z" transform="translate(-10.7847 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(20.6975) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M614 981Q776 981 898.0 917.0Q1020 853 1087.5 739.0Q1155 625 1155 474Q1155 333 1084.5 219.5Q1014 106 889.5 40.0Q765 -26 601 -26Q440 -26 318.0 38.5Q196 103 128.0 217.0Q60 331 60 480Q60 624 130.5 737.0Q201 850 325.5 915.5Q450 981 614 981ZM686 97Q739 107 770.0 155.0Q801 203 805.5 291.0Q810 379 784 509Q759 636 721.0 717.0Q683 798 634.0 833.5Q585 869 530 858Q477 848 446.0 800.0Q415 752 411.0 664.0Q407 576 432 446Q456 320 494.5 238.5Q533 157 581.5 122.0Q630 87 686 97Z" transform="translate(-9.9281 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(32.7625) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M614 981Q776 981 898.0 917.0Q1020 853 1087.5 739.0Q1155 625 1155 474Q1155 333 1084.5 219.5Q1014 106 889.5 40.0Q765 -26 601 -26Q440 -26 318.0 38.5Q196 103 128.0 217.0Q60 331 60 480Q60 624 130.5 737.0Q201 850 325.5 915.5Q450 981 614 981ZM686 97Q739 107 770.0 155.0Q801 203 805.5 291.0Q810 379 784 509Q759 636 721.0 717.0Q683 798 634.0 833.5Q585 869 530 858Q477 848 446.0 800.0Q415 752 411.0 664.0Q407 576 432 446Q456 320 494.5 238.5Q533 157 581.5 122.0Q630 87 686 97Z" transform="translate(-9.9281 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(45.1148) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M131 0Q97 0 82.5 13.5Q68 27 68 50Q68 67 77.5 80.0Q87 93 107 101L138 111Q155 117 162.0 132.5Q169 148 169 183V1228Q169 1256 161.0 1268.0Q153 1280 136 1284L99 1290Q79 1295 70.5 1306.0Q62 1317 62 1334Q62 1354 73.5 1366.0Q85 1378 115 1389L322 1467Q365 1483 392.5 1490.5Q420 1498 444 1498Q482 1498 501.5 1477.0Q521 1456 521 1422V183Q521 148 528.5 133.0Q536 118 552 111L581 100Q613 84 613 53Q613 0 548 0ZM418 434 812 753Q846 781 842.5 808.0Q839 835 801 848L770 858Q751 866 744.0 876.5Q737 887 737 905Q737 928 753.5 941.5Q770 955 798 955H1169Q1198 955 1214.5 942.0Q1231 929 1231 907Q1231 885 1217.5 870.0Q1204 855 1160 844Q1107 831 1063.5 807.0Q1020 783 956 732L459 339ZM800 700 1158 172Q1178 144 1193.5 130.5Q1209 117 1235 106Q1257 93 1268.5 78.5Q1280 64 1280 46Q1280 25 1263.5 12.5Q1247 0 1219 0H779Q754 0 739.0 13.5Q724 27 724 49Q724 64 730.5 74.0Q737 84 753 93L779 102Q801 111 803.0 127.0Q805 143 780 180L569 492Z" transform="translate(-10.4094 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(180) scale(1)"><g transform="translate(0 0) rotate(-46.4051) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M484 538Q484 687 524.5 785.5Q565 884 632.0 932.5Q699 981 776 981Q877 981 931.0 922.5Q985 864 985 749Q985 639 940.0 586.0Q895 533 824 533Q752 533 715.0 571.0Q678 609 678 676V715Q677 744 665.0 758.5Q653 773 626 773Q598 773 574.5 749.5Q551 726 536.0 677.0Q521 628 521 548ZM499 903 521 683V183Q521 152 531.5 138.0Q542 124 575 118L656 104Q683 99 695.5 86.5Q708 74 708 51Q708 27 691.0 13.5Q674 0 642 0H132Q99 0 83.5 13.5Q68 27 68 50Q68 67 77.5 80.0Q87 93 108 101L138 111Q155 117 162.0 132.5Q169 148 169 183V705Q169 733 161.0 745.5Q153 758 136 762L99 767Q79 773 70.5 783.5Q62 794 62 811Q62 831 73.5 843.5Q85 856 116 867L316 942Q376 965 402.5 971.5Q429 978 444 978Q468 978 481.0 961.0Q494 944 499 903Z" transform="translate(-8.2476 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(-35.6254) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M674 132V153L649 156V778Q649 832 621.0 863.0Q593 894 543 894Q500 894 474.5 875.0Q449 856 449 827V728Q449 656 400.0 617.0Q351 578 262 578Q186 578 147.5 611.5Q109 645 109 706Q109 770 165.0 833.0Q221 896 331.5 938.0Q442 980 607 980Q804 980 900.5 904.0Q997 828 997 697V198Q997 174 1007.5 161.0Q1018 148 1038 148Q1058 148 1068.5 158.0Q1079 168 1088 178Q1094 184 1100.5 189.0Q1107 194 1116 194Q1131 194 1137.5 183.5Q1144 173 1144 156Q1144 117 1116.5 75.0Q1089 33 1034.0 3.5Q979 -26 897 -26Q797 -26 735.5 17.5Q674 61 674 132ZM70 211Q70 342 187.5 420.0Q305 498 517 498Q579 498 627.0 488.5Q675 479 708 462L680 387Q653 401 626.0 408.0Q599 415 567 415Q501 415 463.5 377.5Q426 340 426 271Q426 201 460.0 164.5Q494 128 548 128Q589 128 627.0 147.0Q665 166 688 197L711 129Q659 55 567.5 14.5Q476 -26 372 -26Q237 -26 153.5 40.5Q70 107 70 211Z" transform="translate(-9.4549 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(-23.536) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M784 171 773 174V1228Q773 1256 765.0 1268.0Q757 1280 740 1284L702 1290Q683 1295 674.0 1306.0Q665 1317 665 1334Q665 1354 676.5 1366.0Q688 1378 719 1389L925 1467Q969 1483 996.0 1490.5Q1023 1498 1048 1498Q1085 1498 1105.0 1477.0Q1125 1456 1125 1422V183Q1125 148 1132.0 132.5Q1139 117 1156 111L1186 101Q1207 93 1216.5 80.0Q1226 67 1226 50Q1226 27 1210.5 13.5Q1195 0 1161 0H928Q869 0 826.5 40.5Q784 81 784 141ZM60 448Q60 609 125.0 729.0Q190 849 302.0 915.0Q414 981 555 981Q675 981 765.5 927.5Q856 874 918 769L831 704Q783 778 732.0 812.0Q681 846 622 846Q564 846 519.5 808.5Q475 771 449.5 691.5Q424 612 424 485Q424 367 449.5 292.5Q475 218 519.0 182.5Q563 147 619 147Q683 147 737.0 187.5Q791 228 838 315L895 253Q814 123 709.0 48.5Q604 -26 473 -26Q354 -26 260.5 34.5Q167 95 113.5 202.0Q60 309 60 448Z" transform="translate(-10.4420 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(-13.8422) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M521 903V183Q521 148 528.5 132.5Q536 117 553 111L583 101Q604 93 613.0 80.0Q622 67 622 50Q622 27 606.5 13.5Q591 0 558 0H132Q99 0 83.5 13.5Q68 27 68 50Q68 67 77.5 79.5Q87 92 107 101L138 111Q155 117 162.5 132.5Q170 148 170 183V708Q170 736 161.5 748.5Q153 761 136 765L99 770Q79 776 70.5 786.5Q62 797 62 814Q62 834 73.5 846.0Q85 858 116 870L322 947Q368 964 394.5 971.5Q421 979 441 979Q481 979 501.0 957.5Q521 936 521 903ZM324 1099Q228 1099 171.5 1145.5Q115 1192 115 1271Q115 1349 171.5 1394.5Q228 1440 324 1440Q420 1440 476.5 1394.5Q533 1349 533 1271Q533 1192 476.5 1145.5Q420 1099 324 1099Z" transform="translate(-5.4413 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(-4.455) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M614 981Q776 981 898.0 917.0Q1020 853 1087.5 739.0Q1155 625 1155 474Q1155 333 1084.5 219.5Q1014 106 889.5 40.0Q765 -26 601 -26Q440 -26 318.0 38.5Q196 103 128.0 217.0Q60 331 60 480Q60 624 130.5 737.0Q201 850 325.5 915.5Q450 981 614 981ZM686 97Q739 107 770.0 155.0Q801 203 805.5 291.0Q810 379 784 509Q759 636 721.0 717.0Q683 798 634.0 833.5Q585 869 530 858Q477 848 446.0 800.0Q415 752 411.0 664.0Q407 576 432 446Q456 320 494.5 238.5Q533 157 581.5 122.0Q630 87 686 97Z" transform="translate(-9.9281 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(8.1213) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M521 903V183Q521 148 528.5 133.0Q536 118 552 111L581 100Q613 84 613 53Q613 0 548 0H132Q99 0 83.5 13.5Q68 27 68 50Q68 67 77.5 79.5Q87 92 107 101L138 111Q155 117 162.0 132.5Q169 148 169 183V708Q169 736 161.0 748.5Q153 761 136 765L99 770Q79 776 70.5 786.5Q62 797 62 814Q62 834 73.5 846.0Q85 858 115 870L322 947Q365 964 392.5 971.5Q420 979 444 979Q482 979 501.5 957.5Q521 936 521 903ZM488 670 436 725 470 756Q603 878 698.0 929.5Q793 981 875 981Q1001 981 1072.0 896.0Q1143 811 1156 671L1207 184Q1211 149 1217.0 133.0Q1223 117 1240 111L1269 101Q1289 92 1298.5 79.5Q1308 67 1308 50Q1308 27 1292.5 13.5Q1277 0 1244 0H824Q758 0 758 53Q758 84 790 100L820 111Q837 118 846.0 133.5Q855 149 851 184L806 621Q798 697 768.5 734.5Q739 772 680 772Q644 772 604.5 754.5Q565 737 526 703Z" transform="translate(-10.7847 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(20.6975) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M614 981Q776 981 898.0 917.0Q1020 853 1087.5 739.0Q1155 625 1155 474Q1155 333 1084.5 219.5Q1014 106 889.5 40.0Q765 -26 601 -26Q440 -26 318.0 38.5Q196 103 128.0 217.0Q60 331 60 480Q60 624 130.5 737.0Q201 850 325.5 915.5Q450 981 614 981ZM686 97Q739 107 770.0 155.0Q801 203 805.5 291.0Q810 379 784 509Q759 636 721.0 717.0Q683 798 634.0 833.5Q585 869 530 858Q477 848 446.0 800.0Q415 752 411.0 664.0Q407 576 432 446Q456 320 494.5 238.5Q533 157 581.5 122.0Q630 87 686 97Z" transform="translate(-9.9281 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(32.7625) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M614 981Q776 981 898.0 917.0Q1020 853 1087.5 739.0Q1155 625 1155 474Q1155 333 1084.5 219.5Q1014 106 889.5 40.0Q765 -26 601 -26Q440 -26 318.0 38.5Q196 103 128.0 217.0Q60 331 60 480Q60 624 130.5 737.0Q201 850 325.5 915.5Q450 981 614 981ZM686 97Q739 107 770.0 155.0Q801 203 805.5 291.0Q810 379 784 509Q759 636 721.0 717.0Q683 798 634.0 833.5Q585 869 530 858Q477 848 446.0 800.0Q415 752 411.0 664.0Q407 576 432 446Q456 320 494.5 238.5Q533 157 581.5 122.0Q630 87 686 97Z" transform="translate(-9.9281 0) scale(0.0163157 -0.0163157)"/></g></g><g transform="translate(0 0) rotate(45.1148) scale(1)"><g transform="translate(0 -96) rotate(0) scale(1)"><path fill="#F2EFE6" d="M131 0Q97 0 82.5 13.5Q68 27 68 50Q68 67 77.5 80.0Q87 93 107 101L138 111Q155 117 162.0 132.5Q169 148 169 183V1228Q169 1256 161.0 1268.0Q153 1280 136 1284L99 1290Q79 1295 70.5 1306.0Q62 1317 62 1334Q62 1354 73.5 1366.0Q85 1378 115 1389L322 1467Q365 1483 392.5 1490.5Q420 1498 444 1498Q482 1498 501.5 1477.0Q521 1456 521 1422V183Q521 148 528.5 133.0Q536 118 552 111L581 100Q613 84 613 53Q613 0 548 0ZM418 434 812 753Q846 781 842.5 808.0Q839 835 801 848L770 858Q751 866 744.0 876.5Q737 887 737 905Q737 928 753.5 941.5Q770 955 798 955H1169Q1198 955 1214.5 942.0Q1231 929 1231 907Q1231 885 1217.5 870.0Q1204 855 1160 844Q1107 831 1063.5 807.0Q1020 783 956 732L459 339ZM800 700 1158 172Q1178 144 1193.5 130.5Q1209 117 1235 106Q1257 93 1268.5 78.5Q1280 64 1280 46Q1280 25 1263.5 12.5Q1247 0 1219 0H779Q754 0 739.0 13.5Q724 27 724 49Q724 64 730.5 74.0Q737 84 753 93L779 102Q801 111 803.0 127.0Q805 143 780 180L569 492Z" transform="translate(-10.4094 0) scale(0.0163157 -0.0163157)"/></g></g></g><circle cx="-105" cy="0" r="3.45" fill="#CFAD80"/><circle cx="105" cy="0" r="3.45" fill="#CFAD80"/></g></svg></div>
-        <button type="button" class="main-control" id="play" aria-label="Jazz abspielen" hidden>
-          <span class="play-symbol" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96"><title>radionook</title><g transform="translate(48 48) rotate(0) scale(1.0)"><circle cx="0" cy="0" r="48" fill="#CFAD80"/><circle r="44" fill="none" stroke="#755C43" stroke-width="0.8" opacity="0.38"/><path d="M -9 -16 Q -12 -17.5 -12 -13 L-12 13 Q-12 17.5 -8.7 16 L16 2.8 Q20 0 16 -2.8 Z" fill="#292E27"/></g></svg></span>
-          <span class="pause-symbol" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96"><title>radionook</title><g transform="translate(48 48) rotate(0) scale(1.0)"><circle cx="0" cy="0" r="48" fill="#CFAD80"/><circle r="44" fill="none" stroke="#755C43" stroke-width="0.8" opacity="0.38"/><rect x="-13" y="-15" width="9" height="30" rx="2.4" fill="#292E27" opacity="1"/><rect x="4" y="-15" width="9" height="30" rx="2.4" fill="#292E27" opacity="1"/></g></svg></span>
-        </button>
-      </div>
-      <div class="transport">
-        <div class="transport-cell transport-side">
-          <button type="button" class="skip" id="previous" aria-label="Vorheriger Sender" hidden>
-            <svg viewBox="0 0 14 22" aria-hidden="true" focusable="false"><path d="M11 3L3 11l8 8" stroke="#4D6144" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <main class="radio-shell">
+      <header class="brand">
+        <span class="brand-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" aria-hidden="true" focusable="false"><circle cx="160" cy="160" r="151" fill="#51392D"/><circle cx="160" cy="160" r="144" fill="none" stroke="#674B3A" stroke-width="1"/><path d="M27 130C46 51 115 18 193 28C118 21 55 59 27 130Z M41 134C59 68 115 41 188 45C121 44 66 77 41 134Z M127 292C205 302 274 269 294 190C266 261 203 299 127 292Z M132 275C205 279 261 252 279 186C254 243 199 276 132 275Z" fill="#D8BA97"/><path d="M208 112L233 87C251 69 273 87 257 104L226 131" fill="none" stroke="#CDA16D" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><circle cx="160" cy="160" r="78" fill="#CDA16D"/><circle cx="160" cy="160" r="66.5" fill="#F6EDE0"/></svg></span>
+        <h1><span class="visually-hidden">radionook</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -157 1048.70 167" aria-hidden="true" focusable="false"><path fill="#51392D" d="M51.28 -52.47Q51.28 -68.57 55.18 -78.81Q59.08 -89.05 65.99 -93.92Q72.9 -98.78 81.87 -98.78Q91.6 -98.78 97.24 -92.32Q102.88 -85.86 102.88 -72.92Q102.88 -59.99 97.78 -54.02Q92.67 -48.04 84.35 -48.04Q75.72 -48.04 71.36 -51.92Q67 -55.8 67 -62.47V-66.75Q67 -69.53 65.83 -70.81Q64.67 -72.1 62.7 -72.1Q60.73 -72.1 59.16 -70.27Q57.58 -68.43 56.7 -64.72Q55.82 -61.01 55.82 -55.45ZM53.25 -88.64 55.82 -69.17V-28.26Q55.82 -23.58 57.06 -21.2Q58.3 -18.81 61.36 -18.31L68.23 -17.32Q72 -16.81 73.6 -14.43Q75.2 -12.04 75.2 -8.56Q75.2 -4.59 72.73 -2.3Q70.25 0 65.87 0H14.95Q10.69 0 8.16 -2.29Q5.63 -4.58 5.63 -8.56Q5.63 -11.55 6.92 -13.59Q8.2 -15.62 10.58 -17.32L11.95 -18.31Q13.32 -19.31 14.01 -21.24Q14.7 -23.17 14.7 -28.26V-60.58Q14.7 -65.03 13.63 -66.68Q12.56 -68.33 10.76 -69.33L9.4 -70.12Q7.19 -71.44 5.82 -73.18Q4.45 -74.92 4.45 -77.69Q4.45 -80.87 6.34 -83.07Q8.23 -85.26 12.43 -86.87L33.44 -95.03Q37.81 -96.73 40.76 -97.76Q43.7 -98.78 45.96 -98.78Q48.92 -98.78 50.73 -96.61Q52.55 -94.43 53.25 -88.64ZM169.67 -16.46V-19.08L165.71 -19.74V-75.56Q165.71 -79.33 163.71 -81.6Q161.7 -83.88 158.26 -83.88Q155.71 -83.88 153.8 -82.64Q151.88 -81.41 151.88 -79.33V-73.24Q151.88 -64.87 146.2 -60.3Q140.52 -55.72 129.94 -55.72Q120.88 -55.72 116.46 -59.56Q112.05 -63.39 112.05 -70.25Q112.05 -76.84 118.36 -83.38Q124.67 -89.92 137.48 -94.26Q150.3 -98.6 169.6 -98.6Q188.71 -98.6 198 -90.9Q207.29 -83.2 207.29 -69.88V-26.91Q207.29 -25.43 208.13 -24.19Q208.96 -22.94 211.04 -22.94Q212.21 -22.94 212.91 -23.24Q213.61 -23.54 214.21 -23.94Q214.71 -24.24 215.26 -24.49Q215.82 -24.74 216.62 -24.74Q219.27 -24.74 220.69 -22.89Q222.11 -21.04 222.11 -18.36Q222.11 -13.38 218.89 -8.51Q215.67 -3.63 209.76 -0.45Q203.86 2.74 195.72 2.74Q184.63 2.74 177.15 -2.69Q169.67 -8.11 169.67 -16.46ZM108.49 -21.53Q108.49 -35.51 121.25 -43.66Q134 -51.81 155.06 -51.81Q160.73 -51.81 165.21 -51.17Q169.68 -50.53 172.44 -49.26L168.28 -37.59Q166.31 -38.69 164.36 -39.18Q162.42 -39.67 160.07 -39.67Q155.84 -39.67 153.28 -36.98Q150.72 -34.28 150.72 -29.88Q150.72 -25.11 153.43 -22.34Q156.13 -19.56 160.67 -19.56Q163.8 -19.56 166.25 -20.69Q168.69 -21.82 169.85 -23.1L172.42 -11.36Q167.62 -4.62 158.34 -0.94Q149.06 2.74 138.58 2.74Q124.8 2.74 116.65 -4.22Q108.49 -11.17 108.49 -21.53ZM297.09 -21.1 295.1 -21.47V-112.8Q295.1 -117.25 294.03 -118.9Q292.95 -120.54 291.16 -121.55L289.8 -122.33Q287.58 -123.66 286.22 -125.4Q284.85 -127.13 284.85 -129.91Q284.85 -133.09 286.73 -135.28Q288.62 -137.47 292.82 -139.09L313.76 -147.22Q318.86 -149.22 322.13 -150.11Q325.4 -151 329.01 -151Q332.8 -151 334.97 -148.47Q337.14 -145.94 337.14 -142.06V-28.26Q337.14 -23.17 337.88 -21.29Q338.62 -19.41 339.9 -18.31L341.26 -17.32Q343.63 -15.71 344.92 -13.63Q346.21 -11.55 346.21 -8.56Q346.21 -4.58 343.73 -2.29Q341.25 0 336.9 0H315.12Q308 0 302.54 -4.98Q297.09 -9.95 297.09 -16.51ZM225.15 -44.74Q225.15 -61.01 231.76 -73.17Q238.37 -85.33 249.83 -92.06Q261.3 -98.78 275.77 -98.78Q287.83 -98.78 296.72 -93.67Q305.6 -88.56 312.14 -78.13L300.83 -64.99Q297.18 -72.13 293.16 -74.7Q289.13 -77.28 284.5 -77.28Q279.78 -77.28 276.19 -74.11Q272.61 -70.93 270.59 -64.74Q268.58 -58.54 268.58 -49.52Q268.58 -39.99 270.84 -33.84Q273.1 -27.69 276.99 -24.72Q280.87 -21.75 285.7 -21.75Q290.72 -21.75 294.95 -24.92Q299.17 -28.09 302.42 -35.04L309.56 -27.09Q301.15 -13.26 290.52 -5.26Q279.89 2.74 266.19 2.74Q254.42 2.74 245.15 -3.3Q235.88 -9.34 230.51 -20.02Q225.15 -30.7 225.15 -44.74ZM405.84 -89.84V-28.26Q405.84 -23.18 406.58 -21.29Q407.31 -19.41 408.6 -18.31L409.97 -17.32Q412.33 -15.72 413.62 -13.64Q414.91 -11.55 414.91 -8.56Q414.91 -4.58 412.43 -2.29Q409.95 0 405.6 0H364.05Q359.78 0 357.26 -2.29Q354.73 -4.58 354.73 -8.56Q354.73 -11.55 356.02 -13.64Q357.3 -15.72 359.68 -17.32L361.05 -18.31Q362.42 -19.41 363.11 -21.29Q363.8 -23.18 363.8 -28.26V-60.58Q363.8 -65.03 362.73 -66.68Q361.66 -68.33 359.86 -69.33L358.5 -70.12Q356.29 -71.53 354.92 -73.23Q353.55 -74.92 353.55 -77.69Q353.55 -80.87 355.43 -83.06Q357.32 -85.26 361.53 -86.87L382.47 -95Q387.57 -97.01 390.83 -97.9Q394.1 -98.78 397.71 -98.78Q401.5 -98.78 403.67 -96.25Q405.84 -93.72 405.84 -89.84ZM382.78 -107.37Q371.67 -107.37 365.23 -112.59Q358.79 -117.8 358.79 -126.82Q358.79 -135.74 365.23 -140.87Q371.67 -145.99 382.78 -145.99Q393.88 -145.99 400.32 -140.87Q406.76 -135.74 406.76 -126.82Q406.76 -117.8 400.32 -112.59Q393.88 -107.37 382.78 -107.37ZM479.2 -98.78Q496.12 -98.78 508.68 -92.28Q521.24 -85.77 528.16 -74.25Q535.08 -62.73 535.08 -47.54Q535.08 -33.37 527.86 -21.99Q520.65 -10.62 507.69 -3.95Q494.74 2.71 477.62 2.71Q460.8 2.71 448.24 -3.75Q435.68 -10.21 428.71 -21.82Q421.74 -33.43 421.74 -48.9Q421.74 -62.71 428.96 -74.04Q436.18 -85.36 449.08 -92.07Q461.99 -98.78 479.2 -98.78ZM486.62 -18.3Q489.78 -19.18 491.49 -23.31Q493.21 -27.44 493.08 -34.53Q492.96 -41.62 490.36 -51.26Q487.67 -61.46 484.33 -67.68Q480.98 -73.89 477.44 -76.46Q473.9 -79.03 470.66 -78.05Q467.69 -77.26 465.88 -73.31Q464.08 -69.37 464.16 -62.32Q464.24 -55.28 466.92 -44.99Q469.62 -34.8 472.91 -28.63Q476.21 -22.46 479.8 -19.94Q483.38 -17.41 486.62 -18.3ZM595.14 -89.84V-28.26Q595.14 -22.6 595.68 -20.51Q596.22 -18.41 597.7 -17.31L599.27 -16.12Q603.02 -13.31 603.02 -8.56Q603.02 0 594.7 0H553.35Q549.09 0 546.56 -2.29Q544.03 -4.58 544.03 -8.56Q544.03 -11.55 545.32 -13.63Q546.6 -15.71 548.98 -17.32L550.35 -18.31Q551.72 -19.4 552.41 -21.29Q553.1 -23.17 553.1 -28.26V-60.58Q553.1 -65.03 552.03 -66.68Q550.96 -68.33 549.16 -69.33L547.8 -70.12Q545.59 -71.53 544.22 -73.23Q542.85 -74.92 542.85 -77.69Q542.85 -80.87 544.73 -83.06Q546.62 -85.26 550.83 -86.87L571.77 -95Q576.87 -97.01 580.13 -97.9Q583.4 -98.78 587.01 -98.78Q590.8 -98.78 592.97 -96.25Q595.14 -93.72 595.14 -89.84ZM591.58 -61.6 584.06 -70.34 588.6 -74.72Q602.43 -88.05 612.33 -93.42Q622.23 -98.78 630.63 -98.78Q643.56 -98.78 650.78 -90.12Q657.99 -81.46 659.28 -67.37L663.11 -28.26Q663.61 -23.18 664.1 -21.29Q664.58 -19.41 665.86 -18.31L667.23 -17.32Q669.6 -15.52 670.89 -13.54Q672.18 -11.55 672.18 -8.56Q672.18 -4.58 669.7 -2.29Q667.22 0 662.87 0H620.94Q612.62 0 612.62 -8.56Q612.62 -13.33 616.38 -16.12L617.95 -17.31Q619.43 -18.41 620.21 -20.49Q621 -22.57 620.5 -28.18L617.87 -56.81Q617.26 -63.08 614.77 -66.3Q612.28 -69.52 607.08 -69.52Q604.14 -69.52 601.11 -68.47Q598.08 -67.43 594.94 -64.57ZM734.7 -98.78Q751.62 -98.78 764.18 -92.28Q776.74 -85.77 783.66 -74.25Q790.58 -62.73 790.58 -47.54Q790.58 -33.37 783.36 -21.99Q776.15 -10.62 763.19 -3.95Q750.24 2.71 733.12 2.71Q716.3 2.71 703.74 -3.75Q691.18 -10.21 684.21 -21.82Q677.24 -33.43 677.24 -48.9Q677.24 -62.71 684.46 -74.04Q691.68 -85.36 704.58 -92.07Q717.49 -98.78 734.7 -98.78ZM742.12 -18.3Q745.28 -19.18 746.99 -23.31Q748.71 -27.44 748.58 -34.53Q748.46 -41.62 745.86 -51.26Q743.17 -61.46 739.83 -67.68Q736.48 -73.89 732.94 -76.46Q729.4 -79.03 726.16 -78.05Q723.19 -77.26 721.38 -73.31Q719.58 -69.37 719.66 -62.32Q719.74 -55.28 722.42 -44.99Q725.12 -34.8 728.41 -28.63Q731.71 -22.46 735.3 -19.94Q738.88 -17.41 742.12 -18.3ZM856.2 -98.78Q873.12 -98.78 885.68 -92.28Q898.24 -85.77 905.16 -74.25Q912.08 -62.73 912.08 -47.54Q912.08 -33.37 904.86 -21.99Q897.65 -10.62 884.69 -3.95Q871.74 2.71 854.62 2.71Q837.8 2.71 825.24 -3.75Q812.68 -10.21 805.71 -21.82Q798.74 -33.43 798.74 -48.9Q798.74 -62.71 805.96 -74.04Q813.18 -85.36 826.08 -92.07Q838.99 -98.78 856.2 -98.78ZM863.62 -18.3Q866.78 -19.18 868.49 -23.31Q870.21 -27.44 870.08 -34.53Q869.96 -41.62 867.36 -51.26Q864.67 -61.46 861.33 -67.68Q857.98 -73.89 854.44 -76.46Q850.9 -79.03 847.66 -78.05Q844.69 -77.26 842.88 -73.31Q841.08 -69.37 841.16 -62.32Q841.24 -55.28 843.92 -44.99Q846.62 -34.8 849.91 -28.63Q853.21 -22.46 856.8 -19.94Q860.38 -17.41 863.62 -18.3ZM930.34 0Q926.08 0 923.55 -2.29Q921.03 -4.58 921.03 -8.56Q921.03 -11.55 922.31 -13.63Q923.59 -15.71 925.97 -17.32L927.34 -18.31Q928.72 -19.4 929.4 -21.29Q930.09 -23.17 930.09 -28.26V-112.8Q930.09 -117.25 929.02 -118.9Q927.95 -120.54 926.16 -121.55L924.79 -122.33Q922.58 -123.66 921.21 -125.4Q919.84 -127.13 919.84 -129.91Q919.84 -133.09 921.73 -135.28Q923.61 -137.47 927.82 -139.09L948.76 -147.22Q953.86 -149.22 957.13 -150.11Q960.39 -151 964 -151Q967.79 -151 969.96 -148.47Q972.14 -145.94 972.14 -142.06V-28.26Q972.14 -22.6 972.68 -20.51Q973.21 -18.41 974.69 -17.31L976.26 -16.12Q980.01 -13.31 980.01 -8.56Q980.01 0 971.69 0ZM959.26 -43.69 995.4 -72.59Q997.6 -74.23 997.56 -75.51Q997.51 -76.79 995.39 -78.35L993.62 -79.65Q991.93 -81.14 991.05 -82.97Q990.17 -84.8 990.17 -87.28Q990.17 -91.36 992.71 -93.61Q995.25 -95.86 999.54 -95.86H1034.88Q1039.23 -95.86 1041.71 -93.62Q1044.19 -91.38 1044.19 -87.3Q1044.19 -83.79 1042.08 -80.98Q1039.96 -78.16 1033.46 -76.72Q1030.06 -76.04 1026.54 -74.71Q1023.02 -73.38 1017.1 -68.81L965.61 -28.47ZM1001.85 -72.57 1035 -25.26Q1036.67 -22.88 1037.96 -21.49Q1039.25 -20.09 1041.12 -18.41Q1044.06 -15.87 1045.95 -13.45Q1047.84 -11.03 1047.84 -8.06Q1047.84 -4.28 1045.36 -2.14Q1042.88 0 1038.52 0H996.34Q992.68 0 990.35 -2.29Q988.02 -4.58 988.02 -8.56Q988.02 -10.84 988.8 -12.48Q989.58 -14.11 991.17 -15.42L992.74 -16.71Q995.52 -18.67 994.43 -20.75Q993.35 -22.83 991.15 -26.06L974.88 -49.87Z"/></svg></h1>
+      </header>
+      <div class="main">
+        <div class="record-wrap">
+          <div class="record-disc" id="record-disc" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" aria-hidden="true" focusable="false"><circle cx="160" cy="160" r="151" fill="#51392D"/><circle cx="160" cy="160" r="144" fill="none" stroke="#674B3A" stroke-width="1"/><path d="M27 130C46 51 115 18 193 28C118 21 55 59 27 130Z M41 134C59 68 115 41 188 45C121 44 66 77 41 134Z M127 292C205 302 274 269 294 190C266 261 203 299 127 292Z M132 275C205 279 261 252 279 186C254 243 199 276 132 275Z" fill="#D8BA97"/></svg></div>
+          <div class="cup-layer" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" aria-hidden="true" focusable="false"><path d="M208 112L233 87C251 69 273 87 257 104L226 131" fill="none" stroke="#CDA16D" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><circle cx="160" cy="160" r="78" fill="#CDA16D"/><circle cx="160" cy="160" r="66.5" fill="#F6EDE0"/></svg></div>
+          <button type="button" class="play-button" id="play" aria-label="Jazz abspielen" hidden>
+            <svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+              <path class="play-symbol" d="M38 31Q38 27 43 30L69 46Q75 50 69 54L43 70Q38 73 38 68Z" fill="#51392D"/>
+              <g class="pause-symbol" fill="#51392D"><rect x="34" y="31" width="11" height="38" rx="3"/><rect x="55" y="31" width="11" height="38" rx="3"/></g>
+            </svg>
           </button>
         </div>
-        <div class="transport-cell station-info">
-          <span class="status" id="status" role="status" aria-live="polite" hidden></span>
-          <a class="station-name" id="source-link" href="https://www.alrjazz.com/" target="_blank" rel="noopener noreferrer">ALR Jazz Radio</a>
-        </div>
-        <div class="transport-cell transport-side">
-          <button type="button" class="skip" id="next" aria-label="Nächster Sender" hidden>
-            <svg viewBox="0 0 14 22" aria-hidden="true" focusable="false"><path d="M3 3l8 8-8 8" stroke="#4D6144" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
+        <div class="receiver">
+          <h2 class="station-title" id="station-title"><span id="jazz-art"><span class="visually-hidden">Jazz</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -157 456.10 167" aria-hidden="true" focusable="false"><path fill="#51392D" d="M105.3 -27.69Q105.3 -13.61 91.57 -5.07Q77.85 3.47 53.48 3.47Q30.82 3.47 17.88 -5.76Q4.95 -15 4.95 -31.86Q4.95 -41.94 10.58 -48.17Q16.21 -54.41 25.37 -54.41Q34.02 -54.41 39.57 -48.82Q45.13 -43.24 45.13 -32.87V-23.49Q45.13 -17.79 47.47 -14.79Q49.81 -11.79 54.38 -11.79Q58.76 -11.79 60.99 -14.2Q63.23 -16.61 63.23 -20.92Q63.23 -25.32 61.34 -29.17Q59.45 -33.03 56.92 -37.62Q54.38 -42.21 52.49 -48.45Q50.61 -54.69 50.61 -63.69V-108.51Q50.61 -112.4 48.77 -114.15Q46.94 -115.91 43.59 -117.11L38.86 -118.88Q35.11 -120.3 33.47 -123.08Q31.83 -125.87 31.83 -129.71Q31.83 -134.41 34.62 -137.14Q37.42 -139.87 43.26 -139.87H100.23Q106.08 -139.87 108.87 -137.14Q111.67 -134.41 111.67 -129.71Q111.67 -122.33 105.1 -118.84L101.91 -117.14Q99.67 -115.91 98.21 -114.15Q96.74 -112.39 96.74 -108.54V-68.29Q96.74 -60.39 98.04 -54.99Q99.33 -49.59 101.02 -45.49Q102.71 -41.39 104.01 -37.29Q105.3 -33.19 105.3 -27.69ZM184.37 -16.46V-19.08L180.41 -19.74V-75.56Q180.41 -79.33 178.41 -81.6Q176.4 -83.88 172.96 -83.88Q170.41 -83.88 168.5 -82.64Q166.58 -81.41 166.58 -79.33V-73.24Q166.58 -64.87 160.9 -60.3Q155.22 -55.72 144.64 -55.72Q135.58 -55.72 131.16 -59.56Q126.75 -63.39 126.75 -70.25Q126.75 -76.84 133.06 -83.38Q139.37 -89.92 152.18 -94.26Q165 -98.6 184.3 -98.6Q203.41 -98.6 212.7 -90.9Q221.99 -83.2 221.99 -69.88V-26.91Q221.99 -25.43 222.83 -24.19Q223.66 -22.94 225.74 -22.94Q226.91 -22.94 227.61 -23.24Q228.31 -23.54 228.91 -23.94Q229.41 -24.24 229.96 -24.49Q230.52 -24.74 231.32 -24.74Q233.97 -24.74 235.39 -22.89Q236.81 -21.04 236.81 -18.36Q236.81 -13.38 233.59 -8.51Q230.37 -3.63 224.46 -0.45Q218.56 2.74 210.42 2.74Q199.33 2.74 191.85 -2.69Q184.37 -8.11 184.37 -16.46ZM123.19 -21.53Q123.19 -35.51 135.95 -43.66Q148.7 -51.81 169.76 -51.81Q175.43 -51.81 179.91 -51.17Q184.38 -50.53 187.14 -49.26L182.98 -37.59Q181.01 -38.69 179.06 -39.18Q177.12 -39.67 174.77 -39.67Q170.54 -39.67 167.98 -36.98Q165.42 -34.28 165.42 -29.88Q165.42 -25.11 168.13 -22.34Q170.83 -19.56 175.37 -19.56Q178.5 -19.56 180.95 -20.69Q183.39 -21.82 184.55 -23.1L187.12 -11.36Q182.32 -4.62 173.04 -0.94Q163.76 2.74 153.28 2.74Q139.5 2.74 131.35 -4.22Q123.19 -11.17 123.19 -21.53ZM333.11 -71.99 281.76 -5.97 277.49 -16.32H289.59Q297.19 -16.32 302.45 -17.44Q307.71 -18.55 312.05 -22.09Q316.39 -25.63 321.11 -32.83L324.27 -37.59Q326.25 -40.68 329.08 -41.92Q331.91 -43.16 335.03 -42.36Q338.87 -41.37 340.54 -38.74Q342.2 -36.1 341.41 -32.62L335.57 -4.47Q334.78 -0.79 332.66 1.09Q330.53 2.97 326.89 2.97Q323.21 2.97 320.18 1.48Q317.15 0 310.42 0H256.94Q248.42 0 244.7 -3.19Q240.98 -6.38 240.98 -11.22Q240.98 -14.76 242.26 -17.92Q243.54 -21.07 245.72 -23.87L297.56 -89.9L302.94 -79.54H287.33Q281.29 -79.54 277.03 -78.6Q272.77 -77.65 269.36 -74.96Q265.94 -72.27 262.37 -67L258.91 -61.84Q256.91 -58.84 254.07 -57.61Q251.22 -56.37 248.11 -57.09Q244.27 -58.09 242.67 -60.71Q241.06 -63.34 241.76 -66.82L247.11 -91.39Q247.91 -95.18 250.03 -97.01Q252.14 -98.85 255.82 -98.85Q259.48 -98.85 262.55 -97.36Q265.62 -95.86 272.26 -95.86H326.35Q333.11 -95.86 336.47 -93.37Q339.83 -90.88 339.83 -85.91Q339.83 -82.65 338.2 -79.52Q336.58 -76.39 333.11 -71.99ZM441.61 -71.99 390.26 -5.97 385.99 -16.32H398.09Q405.69 -16.32 410.95 -17.44Q416.21 -18.55 420.55 -22.09Q424.89 -25.63 429.61 -32.83L432.77 -37.59Q434.75 -40.68 437.58 -41.92Q440.41 -43.16 443.53 -42.36Q447.37 -41.37 449.04 -38.74Q450.7 -36.1 449.91 -32.62L444.07 -4.47Q443.28 -0.79 441.16 1.09Q439.03 2.97 435.39 2.97Q431.71 2.97 428.68 1.48Q425.65 0 418.92 0H365.44Q356.92 0 353.2 -3.19Q349.48 -6.38 349.48 -11.22Q349.48 -14.76 350.76 -17.92Q352.04 -21.07 354.22 -23.87L406.06 -89.9L411.44 -79.54H395.83Q389.79 -79.54 385.53 -78.6Q381.27 -77.65 377.86 -74.96Q374.44 -72.27 370.87 -67L367.41 -61.84Q365.41 -58.84 362.57 -57.61Q359.72 -56.37 356.61 -57.09Q352.77 -58.09 351.17 -60.71Q349.56 -63.34 350.26 -66.82L355.61 -91.39Q356.41 -95.18 358.53 -97.01Q360.64 -98.85 364.32 -98.85Q367.98 -98.85 371.05 -97.36Q374.12 -95.86 380.76 -95.86H434.85Q441.61 -95.86 444.97 -93.37Q448.33 -90.88 448.33 -85.91Q448.33 -82.65 446.7 -79.52Q445.08 -76.39 441.61 -71.99Z"/></svg></span><span id="genre-label" hidden></span></h2>
+          <a class="source" id="source-link" href="https://www.alrjazz.com/" target="_blank" rel="noopener noreferrer">ALR Jazz Radio</a>
+          <div class="status" id="status" data-state="ready" role="status" aria-live="polite" aria-atomic="true"><span class="status-dot" aria-hidden="true"></span><span id="status-text">Bereit</span></div>
+          <div class="transport" id="transport" hidden>
+            <button type="button" class="skip" id="previous" aria-label="Vorheriger Sender"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5L8 12l8 7" fill="none" stroke="#51392D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button type="button" class="skip" id="next" aria-label="Nächster Sender"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l8 7-8 7" fill="none" stroke="#51392D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="picker" id="picker" role="group" aria-label="Senderauswahl" hidden></div>
         </div>
       </div>
-      <div class="genres" id="genres" role="group" aria-label="Musikauswahl" hidden>
-        <div class="genre-cell"><button type="button" class="genre is-selected" id="genre-0" aria-pressed="true"><span>Jazz</span></button></div>
-        <div class="genre-cell"><button type="button" class="genre is-pending" id="genre-1" aria-pressed="false"><span>Lounge</span></button></div>
-        <div class="genre-cell"><button type="button" class="genre is-pending" id="genre-2" aria-pressed="false"><span>Klassik</span></button></div>
-      </div>
-      <noscript><p class="no-script">Aktiviere JavaScript oder <a href="https://www.alrjazz.com/">höre beim Sender</a>.</p></noscript>
+      <noscript><p class="no-script">Aktiviere JavaScript oder <a href="https://www.alrjazz.com/">höre direkt beim Sender</a>.</p></noscript>
+      <footer class="footer">
+        <button type="button" class="info-toggle" id="info-toggle" aria-controls="info" aria-expanded="false" hidden>Info &amp; Datenschutz</button>
+        <section id="info" class="info" hidden>
+          <h2>Über radionook</h2>
+          <p>Unabhängiger, nichtkommerzieller Webplayer für das private Radiohören. Das integrierte Programm stammt vom verlinkten Sender; radionook ist nicht mit ihm verbunden und speichert, verändert oder leitet selbst keine Musik weiter. Rechte an Musik und Programm verbleiben bei den jeweiligen Rechteinhabern.</p>
+          <p>Die Senderwebsite ist am Player verlinkt. Die Einbettung stellt keine Erlaubnis zur öffentlichen Wiedergabe oder anderweitigen Nutzung dar.</p>
+          <h2>Datenschutz</h2>
+          <p>Der Code dieser Seite setzt keine Cookies, speichert keine persönlichen Einstellungen und enthält keine Analyse-, Tracking- oder Werbeskripte. Die Website wird über GitHub Pages bereitgestellt. GitHub protokolliert beim Seitenaufruf IP-Adressen zu Sicherheitszwecken. Weitere Informationen: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub-Datenschutzerklärung</a>.</p>
+          <p>Erst beim Start eines Senders verbindet sich dein Browser direkt mit dessen Audiostream. Dabei erhält der Streamanbieter insbesondere deine IP-Adresse und technisch notwendige Verbindungsdaten. Der aktuell eingebundene Stream wird über radio30.virtualtronics.com bereitgestellt. Auch die Senderwebsite und der Streamanbieter können eigene Datenverarbeitung durchführen. Senderseitige Werbung kann Bestandteil eines Streams sein.</p>
+          <p>Wortmarke: Fraunces (Fraunces Project Authors, SIL Open Font License 1.1). Alle eingebetteten Grafiken sind eigene radionook-Grafiken.</p>
+        </section>
+      </footer>
+      <audio id="audio" class="audio-element" preload="none" aria-hidden="true">Dein Browser unterstützt HTML5-Audio nicht.</audio>
     </main>
-      <button type="button" class="native-toggle" id="native-toggle" aria-expanded="false" aria-controls="audio-wrap" hidden>Standardplayer</button>
-      <div class="audio-wrap" id="audio-wrap" hidden>
-        <audio id="audio" controls preload="none">Dein Browser unterstützt HTML5-Audio nicht.</audio>
-      </div>
-  </div>
   </div>
   <script>
     (function () {
       "use strict";
-      /* Offizielle Quellen:
-         ALR: https://www.alrjazz.com/2019/06/blog-post.html (Einbettungsanleitung)
-         FluxFM: https://www.fluxfm.de/p/fuer-externe-player-1WZbsCt1TTDNUAfTWhwdZe
-         Swiss Classic: https://www.radioswissclassic.ch/de/empfang/internet
-         Nur nach geklärter Einbettungsberechtigung eine offizielle HTTPS-Streamadresse eintragen.
-         Leerer Stream = nur offizieller Senderlink. Keine eigenen Musikdateien und kein Proxy.
-         iOS-10-Gerätetest vor Veröffentlichung erforderlich. */
-      var stations = [
+      /* Senderregister: ausschließlich offizielle, veröffentlichte HTTPS-Streams
+         mit geklärter Einbettungsgrundlage eintragen. Keine eigenen Proxys.
+         ALR: veröffentlichte Einbettungsanleitung (2019):
+         https://www.alrjazz.com/2019/06/blog-post.html
+         Individuelle Bestätigung noch ausstehend; die Seite kann inzwischen umleiten.
+         Nicht bestätigte Sender bleiben aus der Auswahl vollständig entfernt.
+         Beispiel für einen zukünftigen Eintrag (nicht aktiv):
+         { name: "Klassik", station: "Sendername", site: "https://offizielle-senderseite...",
+           stream: "", enabled: false }
+      */
+      var catalog = [
         { name: "Jazz", station: "ALR Jazz Radio", site: "https://www.alrjazz.com/",
-          stream: "https://radio30.virtualtronics.com/proxy/abaco?mp=/stream" },
-        { name: "Lounge", station: "FluxLounge", site: "https://www.fluxfm.de/p/fuer-externe-player-1WZbsCt1TTDNUAfTWhwdZe",
-          stream: "" },
-        { name: "Klassik", station: "Radio Swiss Classic", site: "https://www.radioswissclassic.ch/de/empfang/internet",
-          stream: "" }
+          stream: "https://radio30.virtualtronics.com/proxy/abaco?mp=/stream", enabled: true }
       ];
+      var stations = [], i;
+      for (i = 0; i < catalog.length; i += 1) {
+        if (catalog[i].enabled === true && /^https:\/\//i.test(catalog[i].stream) &&
+            /^https:\/\//i.test(catalog[i].site)) { stations.push(catalog[i]); }
+      }
       var audio = document.getElementById("audio");
       var play = document.getElementById("play");
       var disc = document.getElementById("record-disc");
       var source = document.getElementById("source-link");
       var status = document.getElementById("status");
-      var wrap = document.getElementById("audio-wrap");
-      var nativeToggle = document.getElementById("native-toggle");
-      var current = 0, attempt = 0, pending = false, nativeOpen = false;
-      var timer = null, i;
+      var statusText = document.getElementById("status-text");
+      var genre = document.getElementById("genre-label");
+      var jazzArt = document.getElementById("jazz-art");
+      var transport = document.getElementById("transport");
+      var picker = document.getElementById("picker");
+      var info = document.getElementById("info");
+      var infoToggle = document.getElementById("info-toggle");
+      var current = 0, attempt = 0, wanted = false, state = "ready", timer = null, buttons = [];
+      var messages = {ready: "Bereit", connecting: "Verbinde …", playing: "Wird abgespielt", paused: "Pausiert", error: "Sender nicht erreichbar. Erneut tippen."};
 
-      /* Zustandsmeldungen ersetzen den Sendernamen, statt das Layout zu verschieben. */
-      function message(value, showLink) {
-        status.textContent = value || "";
-        status.hidden = !value;
-        source.hidden = !!value && !showLink;
-        source.className = "station-name" + (value && showLink ? " is-secondary" : "");
-        source.textContent = value && showLink ? stations[current].station + " ↗" : stations[current].station;
+      function clearTimer() {
+        if (timer !== null) { window.clearTimeout(timer); timer = null; }
       }
-      function spin(playing) { disc.className = "record-disc" + (playing ? " is-spinning" : ""); }
-      function paintPlaying(playing) {
-        play.className = "main-control" + (playing ? " is-playing" : "");
-        play.setAttribute("aria-label", play.disabled ? stations[current].name + " noch nicht verfügbar" : stations[current].name + (playing ? " pausieren" : " abspielen"));
+      function paint(next, detail) {
+        var active = next === "playing" || next === "connecting";
+        state = next;
+        play.className = "play-button" + (active ? " is-active" : "");
+        play.setAttribute("aria-label", next === "connecting" ? "Verbindung abbrechen" :
+          (next === "playing" ? "Wiedergabe pausieren" : stations[current].name + " abspielen"));
+        disc.className = "record-disc" + (next === "playing" ? " is-spinning" : "");
+        status.setAttribute("data-state", next);
+        statusText.textContent = detail || messages[next];
+        if (navigator.mediaSession && "playbackState" in navigator.mediaSession) {
+          try { navigator.mediaSession.playbackState = next === "playing" ? "playing" : (next === "paused" ? "paused" : "none"); } catch (ignore) {}
+        }
       }
-      function clearTimer() { if (timer !== null) { window.clearTimeout(timer); timer = null; } }
-      function stop(disconnect) {
+      function sameSource() {
+        return !!stations[current] && audio.getAttribute("src") === stations[current].stream;
+      }
+      function stop(next, disconnect, detail) {
         attempt += 1;
-        pending = false;
+        wanted = false;
         clearTimer();
+        paint(next, detail);
         audio.pause();
         if (disconnect && audio.getAttribute("src")) {
           audio.removeAttribute("src");
           audio.load();
         }
-        paintPlaying(false);
-        spin(false);
-      }
-      function updateNative() {
-        var available = !!stations[current].stream;
-        wrap.hidden = !(nativeOpen && available);
-        nativeToggle.hidden = !available;
-        nativeToggle.setAttribute("aria-expanded", wrap.hidden ? "false" : "true");
-        nativeToggle.textContent = wrap.hidden ? "Standardplayer" : "Standardplayer ausblenden";
-      }
-      function syncSelection() {
-        var item = stations[current], button, j;
-        source.href = item.site;
-        play.disabled = !item.stream;
-        for (j = 0; j < stations.length; j += 1) {
-          button = document.getElementById("genre-" + j);
-          button.className = "genre" + (!stations[j].stream ? " is-pending" : "") + (j === current ? " is-selected" : "");
-          button.setAttribute("aria-pressed", j === current ? "true" : "false");
-          button.setAttribute("aria-label", stations[j].name + (stations[j].stream ? "" : " – direkte Wiedergabe noch nicht verfügbar"));
-        }
-        paintPlaying(false);
-        spin(false);
-        message(item.stream ? "" : "Noch nicht verfügbar.", !item.stream);
-        updateNative();
       }
       function fail(token) {
-        if (token !== attempt) { return; }
-        stop(true);
-        message(navigator.onLine === false ? "Du bist offline." : "Sender nicht erreichbar.", true);
+        if (token !== attempt || !wanted) { return; }
+        stop("error", true, navigator.onLine === false ? "Offline. Erneut tippen." : messages.error);
       }
       function armTimeout() {
         var token = attempt;
-        clearTimer();
-        timer = window.setTimeout(function () { if (pending) { fail(token); } }, 25000);
+        if (timer !== null) { return; }
+        timer = window.setTimeout(function () {
+          timer = null;
+          if (wanted && state === "connecting") { fail(token); }
+        }, 22000);
       }
       function start() {
         var token, result, item = stations[current];
-        if (!item.stream) { message("Noch nicht verfügbar.", true); return; }
-        if (navigator.onLine === false) { message("Du bist offline.", true); return; }
+        if (!item || wanted) { return; }
+        if (navigator.onLine === false) { paint("error", "Offline. Erneut tippen."); return; }
         token = ++attempt;
-        pending = true;
-        spin(false);
-        message("Verbinde …");
-        paintPlaying(true);
-        if (!audio.getAttribute("src") || audio.error) { audio.setAttribute("src", item.stream); }
+        wanted = true;
+        paint("connecting");
         armTimeout();
         try {
+          if (!sameSource() || audio.error) { audio.setAttribute("src", item.stream); }
+          /* play() bleibt direkt im bewussten Fingertipp; kein Autoplay. */
           result = audio.play();
           if (result && typeof result.catch === "function") {
-            result.catch(function () { fail(token); });
+            result.catch(function () { if (state !== "playing") { fail(token); } });
           }
         } catch (error) { fail(token); }
       }
       function select(index) {
+        if (!stations.length) { return; }
         index = (index + stations.length) % stations.length;
         if (index === current) {
-          if (stations[current].stream && !pending && audio.paused) { start(); }
+          if (!wanted && audio.paused) { start(); }
           return;
         }
-        stop(true);
+        stop("ready", true);
         current = index;
         syncSelection();
-        if (stations[current].stream) { start(); }
+        start();
+      }
+      function syncSelection() {
+        var item = stations[current], j;
+        jazzArt.hidden = item.name !== "Jazz";
+        genre.textContent = item.name;
+        genre.hidden = item.name === "Jazz";
+        source.href = item.site;
+        source.textContent = item.station;
+        for (j = 0; j < buttons.length; j += 1) {
+          buttons[j].className = j === current ? "is-selected" : "";
+          buttons[j].setAttribute("aria-pressed", j === current ? "true" : "false");
+        }
+        paint("ready");
         updateMediaSession();
       }
-      function bindGenre(index) {
-        document.getElementById("genre-" + index).addEventListener("click", function () { select(index); }, false);
+      function addPicker(index) {
+        var button = document.createElement("button");
+        button.type = "button";
+        button.textContent = stations[index].name;
+        button.setAttribute("aria-label", stations[index].name + " – " + stations[index].station);
+        button.addEventListener("click", function () { select(index); }, false);
+        picker.appendChild(button);
+        buttons.push(button);
       }
-      function toggle() {
-        if (pending || !audio.paused) {
-          stop(false);
-          message("");
-        } else { start(); }
-      }
-      play.addEventListener("click", toggle, false);
-      document.getElementById("previous").addEventListener("click", function () { select(current - 1); }, false);
-      document.getElementById("next").addEventListener("click", function () { select(current + 1); }, false);
-      for (i = 0; i < stations.length; i += 1) { bindGenre(i); }
 
+      /* Native Audio-Events sind maßgeblich; keine Animation während des Pufferns. */
       audio.addEventListener("play", function () {
-        if (audio.getAttribute("src") && !audio.paused) {
-          pending = true; paintPlaying(true); message("Verbinde …"); armTimeout();
-        }
+        if (!sameSource() || audio.paused) { return; }
+        if (!wanted) { attempt += 1; wanted = true; }
+        if (state !== "playing") { paint("connecting"); armTimeout(); }
       }, false);
       audio.addEventListener("playing", function () {
-        if (audio.getAttribute("src") && !audio.paused) {
-          pending = false; clearTimer(); paintPlaying(true); spin(true); message(""); updateMediaSession();
-        }
-      }, false);
-      audio.addEventListener("pause", function () {
-        if (audio.getAttribute("src") && audio.paused && !audio.error) {
-          pending = false; clearTimer(); paintPlaying(false); spin(false); message("");
-        }
+        if (!sameSource() || audio.paused || !wanted) { return; }
+        clearTimer();
+        paint("playing");
+        updateMediaSession();
       }, false);
       audio.addEventListener("waiting", function () {
-        if (audio.getAttribute("src") && !audio.paused) {
-          pending = true; spin(false); message("Verbinde …"); armTimeout();
+        if (sameSource() && wanted && !audio.paused) { paint("connecting"); armTimeout(); }
+      }, false);
+      audio.addEventListener("pause", function () {
+        if (sameSource() && wanted && audio.paused && !audio.error) {
+          attempt += 1;
+          wanted = false;
+          clearTimer();
+          paint("paused");
         }
       }, false);
       audio.addEventListener("error", function () {
-        if (audio.getAttribute("src") && audio.error) { fail(attempt); }
+        if (sameSource() && audio.error && wanted) { fail(attempt); }
       }, false);
       audio.addEventListener("ended", function () {
-        stop(true); message("Sender nicht erreichbar.", true);
+        if (sameSource() && wanted) { fail(attempt); }
       }, false);
-      nativeToggle.addEventListener("click", function () {
-        nativeOpen = !nativeOpen;
-        if (nativeOpen && stations[current].stream && !audio.getAttribute("src")) {
-          audio.setAttribute("src", stations[current].stream);
-        }
-        updateNative();
+      play.addEventListener("click", function () {
+        if (state === "connecting") { stop("ready", true); }
+        else if (wanted || !audio.paused) { stop("paused", false); }
+        else { start(); }
       }, false);
-      /* Neuere Browser: optionale Anzeige/Bedienung am Sperrbildschirm.
-         iOS 10 besitzt diese API nicht; native Safari-Audiowiedergabe bleibt davon unabhängig. */
+      document.getElementById("previous").addEventListener("click", function () { select(current - 1); }, false);
+      document.getElementById("next").addEventListener("click", function () { select(current + 1); }, false);
+      infoToggle.addEventListener("click", function () {
+        info.hidden = !info.hidden;
+        infoToggle.setAttribute("aria-expanded", info.hidden ? "false" : "true");
+      }, false);
+      infoToggle.hidden = false;
+
+      /* iOS 10 nutzt die native Audiowiedergabe, nicht die neuere Media Session API.
+         Kein Stoppen bei visibilitychange, pagehide oder Bildschirmsperre. */
       function updateMediaSession() {
         if (!navigator.mediaSession || typeof window.MediaMetadata !== "function") { return; }
         try {
           navigator.mediaSession.metadata = new window.MediaMetadata({
-            title: stations[current].station, artist: stations[current].name, album: "radionook"
+            title: stations[current].station, artist: stations[current].name, album: "radionook",
+            artwork: [{src: "apple-touch-icon.png?v=5", sizes: "180x180", type: "image/png"}]
           });
         } catch (ignore) {}
       }
@@ -394,16 +339,125 @@
           try { navigator.mediaSession.setActionHandler(action, callback); } catch (ignore) {}
         }
       }
-      mediaAction("play", function () { if (!pending && audio.paused) { start(); } });
-      mediaAction("pause", function () { stop(false); message(""); });
-      mediaAction("previoustrack", function () { select(current - 1); });
-      mediaAction("nexttrack", function () { select(current + 1); });
+      if (!stations.length) {
+        source.hidden = true;
+        document.getElementById("station-title").hidden = true;
+        statusText.textContent = "Kein Sender verfügbar.";
+        return;
+      }
+      if (typeof audio.play !== "function") {
+        statusText.textContent = "Hier nicht abspielbar. Direkt beim Sender hören.";
+        return;
+      }
+      mediaAction("play", function () { if (!wanted && audio.paused) { start(); } });
+      mediaAction("pause", function () { if (wanted || !audio.paused) { stop("paused", state === "connecting"); } });
+      if (stations.length > 1) {
+        for (i = 0; i < stations.length; i += 1) { addPicker(i); }
+        transport.hidden = false;
+        picker.hidden = false;
+        mediaAction("previoustrack", function () { select(current - 1); });
+        mediaAction("nexttrack", function () { select(current + 1); });
+      }
       syncSelection();
       play.hidden = false;
-      document.getElementById("previous").hidden = false;
-      document.getElementById("next").hidden = false;
-      document.getElementById("genres").hidden = false;
     }());
   </script>
+  <!-- Fraunces: static lettering outlines from original wght=900, opsz=24, SOFT=100, WONK=1.
+       https://github.com/google/fonts/tree/main/ofl/fraunces
+       Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+  -->
 </body>
 </html>
